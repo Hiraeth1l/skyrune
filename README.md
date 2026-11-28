@@ -7,6 +7,7 @@ This repository holds the mod's game data, and nothing else: no code and no prog
 ## What the data is
 
 - `data/game/`: Hypixel's own wording that Skyrune recognises, such as menu titles, button names, slot positions, tab-list labels, chat lines and scoreboard titles.
+- `data/core/`: the numbers Skyrune's gear engine uses: the list of stats, reforges, gems, enchants, pets, attributes and armor set bonuses.
 - `data/loadouts/`: gear guides for SkyBlock activities, listing which items cover each need at each stage. Each guide names the sources its facts came from.
 - `keys.json`, `manifest.json` and their `.sig` files: the signatures that prove a release is genuine.
 
