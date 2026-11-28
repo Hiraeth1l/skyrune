@@ -1,5 +1,5 @@
 {
-    "release": 3,
+    "release": 4,
     "schema": 1,
     "minMod": "0.2.0",
     "guides": [
@@ -27,6 +27,10 @@
             "sha256": "ac69eaf375bfacd3510219418547c5c0c72d65e376d78083431c9b148117a2c5",
             "size": 369
         },
+        "data/game/activities.json": {
+            "sha256": "93643d811904b5bde1c3caf73a58507acb96c13318f366de0ecf65045f1d0b69",
+            "size": 566
+        },
         "data/game/chat.json": {
             "sha256": "545b7d1e9cb129059debad2378374a966c3a0f9c558e3380b1a926117d942921",
             "size": 310
@@ -42,6 +46,10 @@
         "data/game/tab.json": {
             "sha256": "b83f97271f31e0406736f281e99b6406d75c7db41160853c07f309f8a3c3844b",
             "size": 227
+        },
+        "data/game/trackers.json": {
+            "sha256": "b5984ea6ea0121792962d6fa01506928c1bc67812a8b06b3700c98832374d685",
+            "size": 757
         },
         "data/loadouts/mining.json": {
             "sha256": "5e29f9fa0aecf7c3524160fec42ade3151b92931ffb96b876307c1e1796600bf",

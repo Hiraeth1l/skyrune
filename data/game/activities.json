@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "modes": {
+    "garden": "Garden",
+    "farming_1": "Farming",
+    "mining_1": "Mining",
+    "mining_2": "Mining",
+    "mining_3": "Mining",
+    "crystal_hollows": "Mining",
+    "mineshaft": "Mining",
+    "foraging_1": "Foraging",
+    "combat_1": "Combat",
+    "combat_3": "Combat",
+    "crimson_isle": "Crimson Isle",
+    "kuudra": "Kuudra",
+    "dungeon": "Dungeons",
+    "dungeon_hub": "Dungeons",
+    "rift": "Rift",
+    "fishing_1": "Fishing",
+    "hub": "Hub",
+    "dynamic": "Private Island"
+  },
+  "slayer": "Slayer",
+  "other": "Other"
+}

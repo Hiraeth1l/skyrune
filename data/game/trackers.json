@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "skillLine": "\\+(?<gained>[\\d,]+(?:\\.\\d+)?) (?<skill>Farming|Mining|Combat|Foraging|Fishing|Enchanting|Alchemy|Carpentry|Taming|Hunting|Runecrafting|Social) \\((?:(?<current>[\\d,]+(?:\\.\\d+)?[kmb]?)/(?<needed>[\\d,]+(?:\\.\\d+)?[kmb]?)|(?<percent>\\d+(?:\\.\\d+)?)%)\\)",
+  "slayerQuest": "^Slayer Quest$",
+  "purse": "^(?:Purse|Piggy): ([\\d,]+(?:\\.\\d+)?)",
+  "bits": "^Bits: ([\\d,]+)",
+  "sackHeader": "^\\[Sacks\\] ",
+  "sackLine": "^\\s*(?<delta>[+-][\\d,]+) (?<item>.+?) \\((?<sacks>[^()]+)\\)$",
+  "movedFromSacks": "^Moved [\\d,]+ .+ from your Sacks to your inventory\\.",
+  "essenceLine": "\\+(?<amount>[\\d,]+) (?<type>[A-Z][a-z]+) Essence",
+  "essenceChat": "^\\s+\\+(?<amount>[\\d,]+) (?<type>[A-Z][a-z]+) Essence$"
+}
