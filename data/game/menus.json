@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "pagePrefix": "^\\(\\d+/\\d+\\)\\s*",
+  "storage": {
+    "hubTitle": "Storage",
+    "enderChestTitle": "Ender Chest (?:✦ )?\\((\\d+)/\\d+\\)",
+    "backpackTitle": ".+ Backpack (?:✦ )?\\(Slot #(\\d+)\\)",
+    "enderChestSlots": { "first": 9, "last": 17 },
+    "backpackSlots": { "first": 27, "last": 44 },
+    "enderChestPage": "Ender Chest Page",
+    "lockedPage": "Locked Page",
+    "backpackSlot": "Backpack Slot",
+    "emptyBackpackSlot": "Empty Backpack Slot"
+  },
+  "accessoryBag": { "title": "^Accessory Bag" },
+  "equipment": { "title": "(?i)Equipment" },
+  "attributes": {
+    "title": "(?i)Attribute|Hunting",
+    "level": "Attribute Level:\\s*(\\d+)"
+  },
+  "equipmentSets": {
+    "title": "^Equipment Sets",
+    "equipped": "Slot \\d+: Equipped",
+    "equippedRow": 36
+  },
+  "pets": {
+    "title": "^Pets",
+    "activeLore": "to despawn",
+    "level": "\\[Lvl (\\d+)]",
+    "itemName": "\\[Lvl (\\d+)] (.+?)(?: ✦)?",
+    "rarity": "(COMMON|UNCOMMON|RARE|EPIC|LEGENDARY|MYTHIC)",
+    "rarityLine": "PET",
+    "clickHint": "^(?:(?:Left|Right|Middle|Shift)-)*[Cc]lick to\\b.*"
+  },
+  "wardrobe": {
+    "titles": [
+      "^\\((\\d+)/\\d+\\) Armor Sets$",
+      "^Wardrobe \\((\\d+)/\\d+\\)$"
+    ]
+  },
+  "market": {
+    "binView": "BIN Auction View",
+    "buyNow": "Buy Item Right Now",
+    "createBin": "Create BIN Auction",
+    "sellInventory": "Sell Inventory Now",
+    "sellSacks": "Sell Sacks Now",
+    "priceLore": "Price:",
+    "coins": "([\\d,]+(?:\\.\\d+)?) coins",
+    "itemSlot": 13,
+    "createBinPriceSlot": 31
+  }
+}

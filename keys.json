@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "epoch": 1,
+  "keys": [
+    { "id": "main", "ed25519": "MCowBQYDK2VwAyEAhVNKfqz2MNJozuOKzXZtRtp5Uvy6V9Dvoe5focR/QaY=" }
+  ]
+}

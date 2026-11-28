@@ -1,0 +1,76 @@
+{
+  "id": "mining",
+  "name": "Mining",
+  "source": "hypixelskyblock.minecraft.wiki item pages, Drills, Glacite_Mineshafts and changelogs (the Tutorial:Mining_Guide is flagged outdated, edited 2026-11-06), hypixel.net mining threads Jan and Oct 2026, patch notes through 2026-11; researched 2026-11-24",
+  "tiers": [
+    {
+      "name": "Starting out",
+      "requires": "HotM 0-1",
+      "needs": [
+        { "label": "Tool", "anyOf": ["FRACTURED_MITHRIL_PICKAXE", "RUSTY_TITANIUM_PICKAXE", "BANDAGED_MITHRIL_PICKAXE", "MITHRIL_PICKAXE"], "note": "Rusty Titanium Pickaxe is 50k from Bubu" },
+        { "label": "Helmet", "anyOf": ["GLACITE_HELMET", "LAPIS_ARMOR_HELMET", "MINER_OUTFIT_HELMET", "FLAME_BREAKER_HELMET"] },
+        { "label": "Chestplate", "anyOf": ["GLACITE_CHESTPLATE", "LAPIS_ARMOR_CHESTPLATE", "MINER_OUTFIT_CHESTPLATE", "FLAME_BREAKER_CHESTPLATE"] },
+        { "label": "Leggings", "anyOf": ["GLACITE_LEGGINGS", "LAPIS_ARMOR_LEGGINGS", "MINER_OUTFIT_LEGGINGS", "FLAME_BREAKER_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["GLACITE_BOOTS", "LAPIS_ARMOR_BOOTS", "MINER_OUTFIT_BOOTS", "FLAME_BREAKER_BOOTS"] }
+      ]
+    },
+    {
+      "name": "Dwarven Mines",
+      "requires": "HotM 2-3",
+      "needs": [
+        { "label": "Tool", "anyOf": ["MITHRIL_DRILL_2", "MITHRIL_DRILL_1", "TITANIUM_PICKAXE", "MITHRIL_PICKAXE"], "note": "players run commissions with a Mithril Drill SX-R326 up to HotM 7" },
+        { "label": "Necklace", "anyOf": ["TITANIUM_NECKLACE", "MITHRIL_NECKLACE"], "note": "Mithril set at HotM 2, Titanium set at HotM 3" },
+        { "label": "Cloak", "anyOf": ["TITANIUM_CLOAK", "MITHRIL_CLOAK"] },
+        { "label": "Belt", "anyOf": ["TITANIUM_BELT", "MITHRIL_BELT"] },
+        { "label": "Gloves", "anyOf": ["TITANIUM_GAUNTLET", "MITHRIL_GAUNTLET"] }
+      ]
+    },
+    {
+      "name": "Crystal Hollows",
+      "requires": "HotM 4-5 (the Crystal Hollows opens at HotM 4)",
+      "needs": [
+        { "label": "Tool", "anyOf": ["TITANIUM_DRILL_3", "TITANIUM_DRILL_2", "TITANIUM_DRILL_1", "GEMSTONE_DRILL_3", "GEMSTONE_DRILL_2", "GEMSTONE_DRILL_1", "PICKONIMBUS", "REFINED_TITANIUM_PICKAXE"], "note": "Titanium Drill DR-X355 to DR-X555 for ores; Topaz Drill KGR-12 for gemstones" },
+        { "label": "Helmet", "anyOf": ["SORROW_HELMET"], "note": "Sorrow Armor at HotM 5" },
+        { "label": "Chestplate", "anyOf": ["SORROW_CHESTPLATE"] },
+        { "label": "Leggings", "anyOf": ["SORROW_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["SORROW_BOOTS"] },
+        { "label": "Gem necklace", "anyOf": ["AMBER_NECKLACE"], "note": "gemstone mining equipment; it only pays once you have the powder, Pristine and Spread for it" },
+        { "label": "Gem cloak", "anyOf": ["SAPPHIRE_CLOAK"], "note": "gemstone mining equipment" },
+        { "label": "Gem belt", "anyOf": ["JADE_BELT"], "note": "gemstone mining equipment" },
+        { "label": "Gem gloves", "anyOf": ["AMETHYST_GAUNTLET"], "note": "gemstone mining equipment" },
+        { "label": "Pet", "anyOf": ["PET:SCATHA", "PET:MITHRIL_GOLEM", "PET:SILVERFISH"], "note": "Silverfish, then Mithril Golem; Scatha is best" }
+      ]
+    },
+    {
+      "name": "Divan",
+      "requires": "HotM 6-8",
+      "needs": [
+        { "label": "Tool", "anyOf": ["TITANIUM_DRILL_4", "DIVAN_DRILL"], "note": "Titanium Drill DR-X655 is the cost-effective pick; Divan's Drill at HotM 7" },
+        { "label": "Helmet", "anyOf": ["DIVAN_HELMET"], "note": "Armor of Divan at HotM 6" },
+        { "label": "Chestplate", "anyOf": ["DIVAN_CHESTPLATE"] },
+        { "label": "Leggings", "anyOf": ["DIVAN_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["DIVAN_BOOTS"] },
+        { "label": "Gloves", "anyOf": ["DWARVEN_HANDWARMERS"], "note": "HotM 8" }
+      ]
+    },
+    {
+      "name": "Glacite Mineshafts",
+      "requires": "HotM 7, Breaking Power 9",
+      "needs": [
+        { "label": "Mineshaft tool", "anyOf": ["DIVAN_DRILL", "TITANIUM_DRILL_4", "TITANIUM_DRILL_3", "GEMSTONE_DRILL_4", "GEMSTONE_DRILL_3"], "note": "any drill with Breaking Power 9 or more" },
+        { "label": "Mineshaft armor", "anyOf": ["DIVAN_CHESTPLATE", "SORROW_CHESTPLATE"], "note": "Armor of Divan or Sorrow Armor, with Ice Cold" },
+        { "label": "Light", "anyOf": ["GLACITE_LANTERN", "WILL_O_WISP"] },
+        { "label": "Mineshaft pet", "anyOf": ["PET:GLACITE_GOLEM", "PET:SCATHA", "PET:MAMMOTH"], "note": "Legendary Glacite Golem; Scatha if your Cold Resistance is high; Mammoth counters Cold" }
+      ]
+    },
+    {
+      "name": "Endgame",
+      "requires": "HotM 10",
+      "needs": [
+        { "label": "Tool", "anyOf": ["DIVAN_DRILL"], "note": "Refined, Amber-Polished Drill Engine, Blue Cheese Goblin Omelette, Efficiency X" },
+        { "label": "Necklace", "anyOf": ["DIVAN_PENDANT"] },
+        { "label": "Mithril pet", "anyOf": ["PET:BAL", "PET:SILVERFISH", "PET:GOLDEN_DRAGON"], "note": "Bal swapped with Silverfish for Magma Fields mithril; Golden Dragon for Crystal Hollows mithril" }
+      ]
+    }
+  ]
+}

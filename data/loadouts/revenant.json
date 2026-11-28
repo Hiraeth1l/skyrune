@@ -1,0 +1,68 @@
+{
+  "id": "revenant",
+  "name": "Revenant Horror",
+  "source": "hypixelskyblock.minecraft.wiki Tutorial:Slayer_Guide/Zombie (edited 2026-11-01), Revenant_Horror (spawn table, 0.27.3), 2025 hypixel.net and SkyKings guides, patch notes through 2026-11-17; researched 2026-11-24",
+  "tiers": [
+    {
+      "name": "Tier I",
+      "requires": "No requirements",
+      "needs": [
+        { "label": "Weapon", "anyOf": ["UNDEAD_SWORD", "REVENANT_SWORD", "REAPER_SWORD", "AXE_OF_THE_SHREDDED"], "note": "Undead Sword with Sharpness and Smite; Park or Lapis armor is plenty" }
+      ]
+    },
+    {
+      "name": "Tier II",
+      "requires": "Combat V",
+      "needs": [
+        { "label": "Weapon", "anyOf": ["UNDEAD_SWORD", "VOID_SWORD", "REVENANT_SWORD", "REAPER_SWORD", "AXE_OF_THE_SHREDDED"] },
+        { "label": "Helmet", "anyOf": ["ZOMBIE_HEART", "HARDENED_DIAMOND_HELMET", "END_HELMET", "GLACITE_HELMET"], "note": "Zombie's Heart comes from the Rotten Flesh VI collection" },
+        { "label": "Chestplate", "anyOf": ["HARDENED_DIAMOND_CHESTPLATE", "END_CHESTPLATE", "GLACITE_CHESTPLATE"] },
+        { "label": "Leggings", "anyOf": ["HARDENED_DIAMOND_LEGGINGS", "END_LEGGINGS", "GLACITE_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["HARDENED_DIAMOND_BOOTS", "END_BOOTS", "GLACITE_BOOTS"] },
+        { "label": "Healing", "anyOf": ["WAND_OF_HEALING", "WAND_OF_MENDING"] }
+      ]
+    },
+    {
+      "name": "Tier III",
+      "requires": "Combat X",
+      "needs": [
+        { "label": "Weapon", "anyOf": ["REVENANT_SWORD", "ASPECT_OF_THE_END", "VOID_SWORD"], "note": "Revenant Falchion (Zombie Slayer III), well reforged with Hot Potato Books" },
+        { "label": "Helmet", "anyOf": ["CRYSTALLIZED_HEART", "STRONG_DRAGON_HELMET", "UNSTABLE_DRAGON_HELMET"] },
+        { "label": "Chestplate", "anyOf": ["STRONG_DRAGON_CHESTPLATE", "UNSTABLE_DRAGON_CHESTPLATE"], "note": "Dragon armor reforged to Fierce" },
+        { "label": "Leggings", "anyOf": ["STRONG_DRAGON_LEGGINGS", "UNSTABLE_DRAGON_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["STRONG_DRAGON_BOOTS", "UNSTABLE_DRAGON_BOOTS"] },
+        { "label": "Healing", "anyOf": ["WAND_OF_MENDING"] },
+        { "label": "Pet", "anyOf": ["PET:GHOUL", "PET:WOLF"], "note": "Ghoul for spawning: +50 Combat Wisdom on Zombies since October 2026" }
+      ]
+    },
+    {
+      "name": "Tier IV",
+      "requires": "Combat XV",
+      "needs": [
+        { "label": "Weapon", "anyOf": ["REAPER_SWORD"], "note": "Reaper Falchion (Zombie Slayer VI), max enchanted" },
+        { "label": "Helmet", "anyOf": ["REVIVED_HEART", "STRONG_DRAGON_HELMET", "STARRED_SHADOW_ASSASSIN_HELMET", "SHADOW_ASSASSIN_HELMET"], "note": "the heart helmets give flat Vitality and Mending since the July 2026 healing revamp" },
+        { "label": "Chestplate", "anyOf": ["STRONG_DRAGON_CHESTPLATE", "STARRED_SHADOW_ASSASSIN_CHESTPLATE", "SHADOW_ASSASSIN_CHESTPLATE"], "note": "Strong Dragon to survive, Shadow Assassin for damage (the wiki prefers damage armor here)" },
+        { "label": "Leggings", "anyOf": ["STRONG_DRAGON_LEGGINGS", "STARRED_SHADOW_ASSASSIN_LEGGINGS", "SHADOW_ASSASSIN_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["STRONG_DRAGON_BOOTS", "STARRED_SHADOW_ASSASSIN_BOOTS", "SHADOW_ASSASSIN_BOOTS"] },
+        { "label": "Healing", "anyOf": ["WAND_OF_RESTORATION", "WAND_OF_ATONEMENT"], "note": "wands spend Vitality since the July 2026 healing revamp" },
+        { "label": "Burst heal", "anyOf": ["ZOMBIE_SWORD", "ORNATE_ZOMBIE_SWORD", "FLORID_ZOMBIE_SWORD"] },
+        { "label": "Pet", "anyOf": ["PET:LION", "PET:TURTLE"], "note": "Lion; Turtle for survivability on a budget" }
+      ]
+    },
+    {
+      "name": "Tier V",
+      "requires": "Combat XXV, Zombie Slayer VII; 10,000 Combat XP to spawn since October 2026",
+      "needs": [
+        { "label": "Weapon", "anyOf": ["AXE_OF_THE_SHREDDED", "GIANTS_SWORD", "DARK_CLAYMORE"], "note": "Halberd of the Shredded (Zombie Slayer VIII); Giant's Sword or Dark Claymore for raw damage" },
+        { "label": "Helmet", "anyOf": ["WARDEN_HELMET", "INFERNAL_CRIMSON_HELMET", "FIERY_CRIMSON_HELMET", "BURNING_CRIMSON_HELMET", "PRIMORDIAL_HELMET", "CROWN_OF_AVARICE", "REAPER_MASK"], "note": "Warden Helmet is best (Zombie Slayer VIII); Primordial Helmet or Crown of Avarice on a budget; Reaper Mask now gives a flat +60 Vitality and Mending" },
+        { "label": "Chestplate", "anyOf": ["INFERNAL_CRIMSON_CHESTPLATE", "FIERY_CRIMSON_CHESTPLATE", "BURNING_CRIMSON_CHESTPLATE", "REAPER_CHESTPLATE"], "note": "Crimson (Burning or better) is best; Reaper armor is the cheaper, survivable choice; Necron's is outclassed" },
+        { "label": "Leggings", "anyOf": ["INFERNAL_CRIMSON_LEGGINGS", "FIERY_CRIMSON_LEGGINGS", "BURNING_CRIMSON_LEGGINGS", "REAPER_LEGGINGS"] },
+        { "label": "Boots", "anyOf": ["INFERNAL_CRIMSON_BOOTS", "FIERY_CRIMSON_BOOTS", "BURNING_CRIMSON_BOOTS", "REAPER_BOOTS"] },
+        { "label": "Healing", "anyOf": ["WAND_OF_ATONEMENT"] },
+        { "label": "Burst heal", "anyOf": ["FLORID_ZOMBIE_SWORD"] },
+        { "label": "Power orb", "anyOf": ["MANA_FLUX_POWER_ORB", "OVERFLUX_POWER_ORB", "PLASMAFLUX_POWER_ORB"], "note": "orbs spend 50 Vitality since the July 2026 revamp" },
+        { "label": "Pet", "anyOf": ["PET:ANKYLOSAURUS", "PET:GOLDEN_DRAGON", "PET:LION"], "note": "Ankylosaurus turns 50% of Defense into Strength (up to +500); Golden Dragon is the 500M+ ultimate" }
+      ]
+    }
+  ]
+}

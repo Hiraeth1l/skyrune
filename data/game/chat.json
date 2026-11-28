@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "profile": "You are playing on profile: (\\w+)(?: \\(.+\\))?",
+  "petSummoned": "You summoned your (?:\\[Lvl (\\d+)] )?(.+?)(?: ✦)?!",
+  "petDespawned": "You despawned your (?:\\[Lvl \\d+] )?(.+?)(?: ✦)?!",
+  "autopet": "Autopet equipped your \\[Lvl (\\d+)] (.+?)(?: ✦)?! VIEW RULE"
+}

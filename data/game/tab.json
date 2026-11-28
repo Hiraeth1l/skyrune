@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "garden": {
+    "visitors": "Visitors",
+    "nextVisitor": "Next Visitor:",
+    "newVisitor": " NEW!",
+    "queueFull": "Queue Full!",
+    "pests": "Pests",
+    "alive": "Alive:",
+    "plots": "Plots:"
+  }
+}
