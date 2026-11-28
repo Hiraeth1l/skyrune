@@ -1,0 +1,6 @@
+{
+  "infiltration": { "stat": "FARMING_FORTUNE", "perLevel": 3.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
+  "lunar_power":  { "stat": "FARMING_FORTUNE", "perLevel": 5.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
+  "solar_power":  { "stat": "FARMING_FORTUNE", "perLevel": 5.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
+  "ultimate_dna": { "stat": "FARMING_FORTUNE", "perLevel": 1.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] }
+}

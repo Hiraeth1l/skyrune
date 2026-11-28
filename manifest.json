@@ -1,5 +1,5 @@
 {
-    "release": 2,
+    "release": 3,
     "schema": 1,
     "minMod": "0.2.0",
     "guides": [
@@ -7,6 +7,26 @@
         "mining"
     ],
     "files": {
+        "data/core/attributes.json": {
+            "sha256": "0eef8b176da1cc434f8fb223de7c1a1244056bd5be10e0cccdc9344aa054de04",
+            "size": 471
+        },
+        "data/core/farming.json": {
+            "sha256": "cd4602e2e82871e1ec76e5e04dd1aa286741093f642578adb8b00bc5db1d6121",
+            "size": 2170
+        },
+        "data/core/modifiers.json": {
+            "sha256": "18975eb1c7e076ea3c95b8d47d8c332ebbc22094591dacd4322f344185708f9c",
+            "size": 989
+        },
+        "data/core/pets.json": {
+            "sha256": "b34510264bff21baf6fdbeec8fbf75e541edc095ca15cfd505da4f98bd95797f",
+            "size": 752
+        },
+        "data/core/stats.json": {
+            "sha256": "ac69eaf375bfacd3510219418547c5c0c72d65e376d78083431c9b148117a2c5",
+            "size": 369
+        },
         "data/game/chat.json": {
             "sha256": "545b7d1e9cb129059debad2378374a966c3a0f9c558e3380b1a926117d942921",
             "size": 310

@@ -1,0 +1,37 @@
+{
+  "id": "farming",
+  "weights": { "FARMING_FORTUNE": 1.0, "FARMING_WISDOM": 0.1 },
+  "slots": ["HELMET","CHESTPLATE","LEGGINGS","BOOTS","TOOL","NECKLACE","CLOAK","BELT","GLOVES"],
+  "tiers": [
+    { "name": "budget", "coinCeiling": 50000000 },
+    { "name": "maxed", "coinCeiling": 2000000000 },
+    { "name": "hypermax", "coinCeiling": null }
+  ],
+  "itemCategories": ["FARMING_TOOL","HELMET","CHESTPLATE","LEGGINGS","BOOTS","NECKLACE","CLOAK","BELT","GLOVES","BRACELET"],
+  "armorSetBonus": {
+    "CROPIE": { "stat": "FARMING_FORTUNE", "value": 45 },
+    "SQUASH": { "stat": "FARMING_FORTUNE", "value": 60 },
+    "FERMENTO": { "stat": "FARMING_FORTUNE", "value": 75 },
+    "HELIANTHUS": { "stat": "FARMING_FORTUNE", "value": 75 }
+  },
+  "targetReforge": { "ARMOR": "mossy", "TOOL": "blessed", "EQUIPMENT": "rooted" },
+  "targetEnchants": {
+    "ARMOR": { "pesterminator": 5 },
+    "TOOL": { "harvesting": 6, "cultivating": 10, "dedication": 4, "replenish": 1 },
+    "EQUIPMENT": { "green_thumb": 5 }
+  },
+  "recombobulate": ["ARMOR", "EQUIPMENT"],
+  "targetGemstone": { "ARMOR": "PERFECT_PERIDOT_GEM", "TOOL": "PERFECT_PERIDOT_GEM" },
+  "petCandidates": [
+    { "type": "MOOSHROOM_COW", "rarities": ["EPIC","LEGENDARY","MYTHIC"], "heldItems": ["YELLOW_BANDANA","GREEN_BANDANA"] },
+    { "type": "ELEPHANT", "rarities": ["EPIC","LEGENDARY","MYTHIC"], "heldItems": ["YELLOW_BANDANA","GREEN_BANDANA"] },
+    { "type": "ROSE_DRAGON", "rarities": ["LEGENDARY","MYTHIC"], "heldItems": [] }
+  ],
+  "accessoryCandidates": ["HELIANTHUS_RELIC"],
+  "attributes": [
+    { "id": "infiltration", "name": "Infiltration", "levelByTier": { "budget": 0, "maxed": 5, "hypermax": 10 }, "tradeableShardId": "SHARD_TERMITE" },
+    { "id": "lunar_power", "name": "Lunar Power", "levelByTier": { "budget": 0, "maxed": 5, "hypermax": 10 }, "tradeableShardId": "SHARD_LUNAR_MOTH" },
+    { "id": "solar_power", "name": "Solar Power", "levelByTier": { "budget": 0, "maxed": 5, "hypermax": 10 }, "tradeableShardId": "SHARD_FIREFLY" },
+    { "id": "ultimate_dna", "name": "Ultimate DNA", "levelByTier": { "budget": 0, "maxed": 0, "hypermax": 10 }, "tradeableShardId": "SHARD_GALAXY_FISH" }
+  ]
+}
