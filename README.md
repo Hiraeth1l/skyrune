@@ -1,6 +1,6 @@
 # Skyrune data
 
-Skyrune is a client mod for Hypixel SkyBlock, for Minecraft 26.2 on Fabric. It is a personal project and is not publicly released.
+Skyrune is a client mod for Hypixel SkyBlock, for Minecraft 26.2 and 26.3 on Fabric. It is a personal project: only its author uses it, and it is not publicly released.
 
 This repository holds the mod's game data, and nothing else: no code and no programs. When Hypixel renames a menu or changes a chat line, the fix ships here as a data release, so the mod picks it up without a new build.
 
@@ -22,7 +22,9 @@ This repository never contains a Skyrune jar or any other program. A jar, an ins
 
 ## Hypixel API use
 
-With the player's own Hypixel API key, Skyrune reads that player's SkyBlock profile to compare their gear with the guides. Bazaar prices come from Hypixel's public Bazaar endpoint, which needs no key. Nothing Skyrune reads is shared with anyone.
+Skyrune runs only in its author's own game, with the author's own Hypixel API key. The key stays in that game's settings: it is never in the mod's code, in this repository or in a release, and Skyrune never asks anyone else for a key.
+
+With that key, Skyrune reads the author's own SkyBlock profile and garden to compare the author's gear with the guides. It asks only when the author opens those pages or refreshes them, and keeps the answer cached. Bazaar prices come from Hypixel's public Bazaar endpoint, which needs no key. Skyrune collects nothing about other players and shares nothing it reads.
 
 ## Credits
 
