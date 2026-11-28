@@ -1,5 +1,5 @@
 {
-    "release": 1,
+    "release": 2,
     "schema": 1,
     "minMod": "0.2.0",
     "guides": [
@@ -12,8 +12,8 @@
             "size": 310
         },
         "data/game/menus.json": {
-            "sha256": "2dc851a8302bcfee1e86c485506e719b899e80cd16df15583f4fd4977ccbb025",
-            "size": 1565
+            "sha256": "6807076db5a7619d44e067f22c8d9bc830b3d1b5cc4e7ec38fc2f060ed5f3d94",
+            "size": 1566
         },
         "data/game/scoreboard.json": {
             "sha256": "e69fa675e8fd622182ec6c08e8968689c9ccf58777e3354627db0262f6534fc5",

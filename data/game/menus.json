@@ -12,7 +12,7 @@
     "backpackSlot": "Backpack Slot",
     "emptyBackpackSlot": "Empty Backpack Slot"
   },
-  "accessoryBag": { "title": "^Accessory Bag" },
+  "accessoryBag": { "title": "^Accessory Bag$" },
   "equipment": { "title": "(?i)Equipment" },
   "attributes": {
     "title": "(?i)Attribute|Hunting",
