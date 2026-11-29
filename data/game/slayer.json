@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "credit": "Base slayer XP per tier from SkyHanni-REPO (MIT License, Copyright (c) 2022 hannibal2)",
+  "complete": "^\\s*SLAYER QUEST COMPLETE!",
+  "boss": "^(?<boss>.+?) (?<tier>[IVX]+)$",
+  "bosses": [
+    { "name": "Revenant Horror", "xpKey": "Zombie Slayer", "xp": [5, 25, 100, 500, 1500] },
+    { "name": "Tarantula Broodfather", "xpKey": "Spider Slayer", "xp": [5, 25, 100, 500, 1500] },
+    { "name": "Sven Packmaster", "xpKey": "Wolf Slayer", "xp": [5, 25, 100, 500] },
+    { "name": "Voidgloom Seraph", "xpKey": "Enderman Slayer", "xp": [5, 25, 100, 500] },
+    { "name": "Inferno Demonlord", "xpKey": "Blaze Slayer", "xp": [5, 25, 100, 500] },
+    { "name": "Riftstalker Bloodfiend", "xpKey": "Vampire Slayer", "xp": [10, 25, 60, 120, 160] }
+  ]
+}

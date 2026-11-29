@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "sidebar": {
+    "hide": ["^$", "^www\\.hypixel\\.net$"],
+    "server": "^(?<date>\\d{2}/\\d{2}/\\d{2}) (?<server>\\S+)(?: .*)?$",
+    "location": "^[\\u23E3\\u0444\\uE000-\\uF8FF]\\s*(?<area>.+)$",
+    "season": "^(?:Early |Late )?(?:Spring|Summer|Autumn|Winter) \\d{1,2}(?:st|nd|rd|th)$",
+    "time": "^\\d{1,2}:\\d{2}(?:am|pm)\\b.*$"
+  },
+  "tab": {
+    "columns": ["^Info$", "^Account Info$", "^Dungeon Stats$", "^Server Info$"],
+    "players": "^(?:Players|Party) \\(\\d+\\)$",
+    "area": "^(?:Area|Dungeon): (?<area>.+)$",
+    "fold": "Available",
+    "percent": "(\\d+(?:\\.\\d+)?)%",
+    "sections": ["Area", "Profile", "Pet", "Daily Quests", "Forges", "Commissions", "Powders", "Collection", "Active Effects", "Skills", "Visitors", "Pests", "Jacob's Contest", "Slayer", "Bestiary", "Events", "Minions", "Timers"],
+    "powders": "Powders",
+    "commissions": "Commissions",
+    "done": "DONE",
+    "skills": "Skills",
+    "jacob": "^Jacob's Contest:(?: (?<time>(?:\\d+[dhms] ?)+?)(?<left> left)?)?$",
+    "jacobStarts": "^Starts In: (?<time>.+)$"
+  }
+}

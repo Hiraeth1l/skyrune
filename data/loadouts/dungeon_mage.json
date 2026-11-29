@@ -1,0 +1,293 @@
+{
+  "id": "dungeon_mage",
+  "name": "Dungeons · Mage",
+  "source": "hypixelskyblock.minecraft.wiki class guides (Mage RCM/LCM, Archer, Berserk, Tank, Healer, Master Mode; edited Nov 2026), SkyBlock 0.26.1 and 0.27 patch notes, hypixel.net guides 2024-2026; researched 2026-11-29",
+  "tiers": [
+    {
+      "name": "F1-F4",
+      "requires": "Catacombs 1+ (F1)",
+      "needs": [
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "BAT_WAND",
+            "BONZO_STAFF",
+            "CRYPT_DREADLORD_SWORD"
+          ],
+          "note": "Spirit Sceptre is required once F4 is done; Bonzo's Staff or Dreadlord Sword before"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "WISE_DRAGON_CHESTPLATE",
+            "ZOMBIE_SOLDIER_CHESTPLATE"
+          ],
+          "note": "Wise Dragon (budget Zombie Soldier)"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "WISE_DRAGON_LEGGINGS",
+            "ZOMBIE_SOLDIER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "WISE_DRAGON_BOOTS",
+            "ZOMBIE_SOLDIER_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "SHADOW_GOGGLES",
+            "DARK_GOGGLES"
+          ],
+          "note": "Shadow Goggles from F3"
+        },
+        {
+          "label": "Necklace",
+          "anyOf": [
+            "BALLOON_SNAKE"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:SHEEP"
+          ],
+          "note": "Sheep with a Textbook"
+        }
+      ]
+    },
+    {
+      "name": "F5-F7",
+      "requires": "Catacombs 14+ (F5), F7 needs 24",
+      "needs": [
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "HYPERION",
+            "ASTRAEA",
+            "BAT_WAND"
+          ],
+          "note": "Hyperion for F7; don't mage F7 without it"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "WISE_WITHER_CHESTPLATE",
+            "NECROMANCER_LORD_CHESTPLATE"
+          ],
+          "note": "Storm's at F7; Necromancer Lord for EHP at F6"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "WISE_WITHER_LEGGINGS",
+            "NECROMANCER_LORD_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "WISE_WITHER_BOOTS",
+            "NECROMANCER_LORD_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "WITHER_GOGGLES"
+          ],
+          "note": "+45 Ability Damage"
+        },
+        {
+          "label": "Cloak",
+          "anyOf": [
+            "SHADOW_ASSASSIN_CLOAK"
+          ]
+        },
+        {
+          "label": "Belt",
+          "anyOf": [
+            "IMPLOSION_BELT"
+          ]
+        },
+        {
+          "label": "Gloves",
+          "anyOf": [
+            "GAUNTLET_OF_CONTAGION",
+            "SOULWEAVER_GLOVES"
+          ]
+        },
+        {
+          "label": "Utility",
+          "anyOf": [
+            "ICE_SPRAY_WAND"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:SHEEP",
+            "PET:GOLDEN_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M1-M4",
+      "requires": "Catacombs 26+ for M1 (0.27; the wiki still says 24)",
+      "needs": [
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "HYPERION"
+          ],
+          "note": "Heroic Hyperion for right-click mage; Chimera III-IV is a fine left-click stopgap"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "WISE_WITHER_CHESTPLATE"
+          ],
+          "note": "Storm's, recombobulated"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "WISE_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "WISE_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "WITHER_GOGGLES"
+          ]
+        },
+        {
+          "label": "Necklace",
+          "anyOf": [
+            "BONE_NECKLACE",
+            "BALLOON_SNAKE"
+          ]
+        },
+        {
+          "label": "Cloak",
+          "anyOf": [
+            "SHADOW_ASSASSIN_CLOAK"
+          ]
+        },
+        {
+          "label": "Belt",
+          "anyOf": [
+            "IMPLOSION_BELT"
+          ]
+        },
+        {
+          "label": "Gloves",
+          "anyOf": [
+            "SOULWEAVER_GLOVES"
+          ]
+        },
+        {
+          "label": "Teleport",
+          "anyOf": [
+            "ASPECT_OF_THE_VOID"
+          ],
+          "note": "with Etherwarp"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:SHEEP"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M5-M7",
+      "requires": "Catacombs 34+ for M5 (0.27; the wiki still says 32)",
+      "needs": [
+        {
+          "label": "Clear weapon",
+          "anyOf": [
+            "HYPERION"
+          ],
+          "note": "Right-click Hyperion to clear"
+        },
+        {
+          "label": "Boss weapon",
+          "anyOf": [
+            "DARK_CLAYMORE",
+            "HYPERION"
+          ],
+          "note": "Left-click: Withered Chimera V Dark Claymore, Fabled Chimera V Hyperion vs the Wither Lords; Legion V by M5, Chimera V by M6, 5th Master Star by M7"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "WISE_WITHER_CHESTPLATE"
+          ],
+          "note": "Storm's with Ancient, 4-5 Master Stars"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "WISE_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "WISE_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "WITHER_GOGGLES"
+          ],
+          "note": "for clear and blood rush"
+        },
+        {
+          "label": "Belt",
+          "anyOf": [
+            "IMPLOSION_BELT",
+            "ADAPTIVE_BELT"
+          ],
+          "note": "Implosion to clear, Adaptive for the boss"
+        },
+        {
+          "label": "Gloves",
+          "anyOf": [
+            "SOULWEAVER_GLOVES"
+          ]
+        },
+        {
+          "label": "Utility",
+          "anyOf": [
+            "ICE_SPRAY_WAND",
+            "RAGNAROCK_AXE"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON"
+          ],
+          "note": "with Hephaestus Remedies; Black Cat for terminals"
+        }
+      ]
+    }
+  ]
+}

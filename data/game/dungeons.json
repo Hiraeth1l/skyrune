@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "credit": "Chat lines from SkyHanni-REPO (MIT License, Copyright (c) 2022 hannibal2)",
+  "modes": ["dungeon"],
+  "floor": "^The Catacombs \\((?<floor>[EFM]\\d?)\\)$",
+  "start": "^\\[NPC\\] Mort: Here, I found this map when I first entered the dungeon\\.",
+  "splits": [
+    { "name": "Blood open", "pattern": "^The BLOOD DOOR has been opened!" },
+    { "name": "Watcher done", "pattern": "^\\[BOSS\\] The Watcher: You have proven yourself\\. You may pass\\." },
+    { "name": "Boss", "pattern": "^\\[BOSS\\] (?!The Watcher)" },
+    { "name": "Finished", "pattern": "^☠ Defeated .+ in " }
+  ],
+  "cleared": "^Cleared: (?<percent>[\\d.]+)% \\((?<score>\\d+)\\)",
+  "time": "^Time Elapsed: (?:(?<minutes>\\d+)m )?(?<seconds>\\d+)s",
+  "ranks": [
+    { "name": "S+", "min": 300 },
+    { "name": "S", "min": 270 },
+    { "name": "A", "min": 230 },
+    { "name": "B", "min": 160 },
+    { "name": "C", "min": 100 },
+    { "name": "D", "min": 0 }
+  ],
+  "stats": ["Secrets Found", "Crypts", "Deaths", "Puzzles"]
+}

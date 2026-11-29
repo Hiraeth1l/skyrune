@@ -1,10 +1,15 @@
 {
-    "release": 4,
+    "release": 5,
     "schema": 1,
     "minMod": "0.2.0",
     "guides": [
         "revenant",
-        "mining"
+        "mining",
+        "dungeon_mage",
+        "dungeon_archer",
+        "dungeon_berserk",
+        "dungeon_tank",
+        "dungeon_healer"
     ],
     "files": {
         "data/core/attributes.json": {
@@ -12,44 +17,100 @@
             "size": 471
         },
         "data/core/farming.json": {
-            "sha256": "cd4602e2e82871e1ec76e5e04dd1aa286741093f642578adb8b00bc5db1d6121",
-            "size": 2170
+            "sha256": "3ebc27e18fb0660fedfd90451b1db8ca7e3ed01f4041ff8ef7d15f9bd338ff51",
+            "size": 2547
         },
         "data/core/modifiers.json": {
             "sha256": "18975eb1c7e076ea3c95b8d47d8c332ebbc22094591dacd4322f344185708f9c",
             "size": 989
         },
+        "data/core/petlevels.json": {
+            "sha256": "6cbef19f6b7f804dd53f613bcdb69abadd9fdccb3576fe2d453e66010da4b146",
+            "size": 3455
+        },
         "data/core/pets.json": {
-            "sha256": "b34510264bff21baf6fdbeec8fbf75e541edc095ca15cfd505da4f98bd95797f",
-            "size": 752
+            "sha256": "904263466340b2a8632037f2504bf99415db48c07293af813fdd5de086ea4722",
+            "size": 754
         },
         "data/core/stats.json": {
             "sha256": "ac69eaf375bfacd3510219418547c5c0c72d65e376d78083431c9b148117a2c5",
             "size": 369
         },
         "data/game/activities.json": {
-            "sha256": "93643d811904b5bde1c3caf73a58507acb96c13318f366de0ecf65045f1d0b69",
-            "size": 566
+            "sha256": "d9c2c5505a864916df973d58287788bc92caa2deb8386578ce6dcf4d22eced7c",
+            "size": 568
         },
         "data/game/chat.json": {
             "sha256": "545b7d1e9cb129059debad2378374a966c3a0f9c558e3380b1a926117d942921",
             "size": 310
         },
+        "data/game/dungeons.json": {
+            "sha256": "d9cf5ad0215ccd987da3300e3cf8a051fa9c8c8904da678930e907324de694db",
+            "size": 1028
+        },
+        "data/game/fishing.json": {
+            "sha256": "377bec9d6ec3acc2d073e37bc56d5cb9f5ec2ee744b8089ead1002f4e5ad228a",
+            "size": 10414
+        },
+        "data/game/hud.json": {
+            "sha256": "7547959a8c35b023e547352e27774acd73291636b82599e6208926e65fd17dd4",
+            "size": 1082
+        },
+        "data/game/items.json": {
+            "sha256": "9f133896a11992012d01b6562cad45f7ce2fe8eb605e5dfe82ded4639a35b5cb",
+            "size": 1103
+        },
         "data/game/menus.json": {
             "sha256": "6807076db5a7619d44e067f22c8d9bc830b3d1b5cc4e7ec38fc2f060ed5f3d94",
             "size": 1566
+        },
+        "data/game/mining.json": {
+            "sha256": "28b522e9a06e92cf0f75ddf44f588908f5d63715face116a5e11dbda322fb519",
+            "size": 1316
+        },
+        "data/game/puzzles.json": {
+            "sha256": "f98087786c1c218182b3366f45eec53e0795b604b25674bf809e5d364586f6c0",
+            "size": 2384
         },
         "data/game/scoreboard.json": {
             "sha256": "e69fa675e8fd622182ec6c08e8968689c9ccf58777e3354627db0262f6534fc5",
             "size": 124
         },
+        "data/game/slayer.json": {
+            "sha256": "2fb6f0eb104755114561a1249d8c55eca460cbc8ea2f1472f99a4d96588ef874",
+            "size": 776
+        },
         "data/game/tab.json": {
             "sha256": "b83f97271f31e0406736f281e99b6406d75c7db41160853c07f309f8a3c3844b",
             "size": 227
         },
+        "data/game/terminals.json": {
+            "sha256": "ce4a196b948cddde02fa772b133180b20b54dad75c016fef8874eb1f5c9933de",
+            "size": 902
+        },
         "data/game/trackers.json": {
             "sha256": "b5984ea6ea0121792962d6fa01506928c1bc67812a8b06b3700c98832374d685",
             "size": 757
+        },
+        "data/loadouts/dungeon_archer.json": {
+            "sha256": "92c3fc98fe926cd36cf9aba0bf6c8b86892ad56da8d579736ca5c65b46ec9f83",
+            "size": 5233
+        },
+        "data/loadouts/dungeon_berserk.json": {
+            "sha256": "679c541b8d6c1105b1016756839d63659d79e0db5ac28219753af2373a1a8afc",
+            "size": 5356
+        },
+        "data/loadouts/dungeon_healer.json": {
+            "sha256": "db0ba2a35909687170fc4bba096a660c79b0a461be0de9cfa0fb7939fa5ede35",
+            "size": 4779
+        },
+        "data/loadouts/dungeon_mage.json": {
+            "sha256": "1018d5288403c402b2497f4f2e80956f3ca12424b91dd5eb2288e1b7c71de41a",
+            "size": 6787
+        },
+        "data/loadouts/dungeon_tank.json": {
+            "sha256": "3485720787c51d4828a9bc606e0b3d772e007b552a2c2e1ea4cd993cc8a37b5d",
+            "size": 5577
         },
         "data/loadouts/mining.json": {
             "sha256": "5e29f9fa0aecf7c3524160fec42ade3151b92931ffb96b876307c1e1796600bf",
@@ -59,5 +120,10 @@
             "sha256": "696405629765bd0363218cb05e35140001f89a03612127812de7ab0e15786ca8",
             "size": 5428
         }
+    },
+    "catalogue": {
+        "path": "catalogue/51c6e7c216b0399a7f817667bca1a5fa8ed54bdd5341b88195acdc4d52f5baa3.zip",
+        "sha256": "51c6e7c216b0399a7f817667bca1a5fa8ed54bdd5341b88195acdc4d52f5baa3",
+        "size": 12685863
     }
 }

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "rarityLine": "^(?:a )?(?<rarity>VERY SPECIAL|SPECIAL|UNCOMMON|COMMON|RARE|EPIC|LEGENDARY|MYTHIC|DIVINE|ULTIMATE|ADMIN)(?: [A-Z][A-Z -]*?)?(?: a)?$",
+  "rarityColors": {
+    "COMMON": "FFFFFF",
+    "UNCOMMON": "55FF55",
+    "RARE": "5555FF",
+    "EPIC": "AA00AA",
+    "LEGENDARY": "FFAA00",
+    "MYTHIC": "FF55FF",
+    "DIVINE": "55FFFF",
+    "SPECIAL": "FF5555",
+    "VERY SPECIAL": "FF5555",
+    "ULTIMATE": "AA0000",
+    "ADMIN": "AA0000"
+  },
+  "slotText": [
+    { "on": "name", "pattern": "^\\[Lvl (\\d+)\\]" },
+    { "on": "name", "pattern": " Minion ([IVXL]+)$", "roman": true },
+    { "on": "book", "pattern": "^.+ ([IVX]+)$", "roman": true },
+    { "on": "lore", "pattern": "^Level (\\d+)(?:/\\d+)?$", "menu": "^Heart of the (?:Mountain|Forest)$" },
+    { "on": "name", "pattern": "^Tier (\\d+)$", "menu": "^Heart of the (?:Mountain|Forest)$" }
+  ],
+  "bookName": "Enchanted Book",
+  "protectTitles": ["^Salvage Items?$", "^You {2,}", "Auction House$", "^Create (?:BIN )?Auction$"],
+  "sellButtons": ["Sell Item", "Sell Inventory"],
+  "colorFromName": ["^\\[Lvl \\d+\\] "]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "dungeon_healer",
+  "name": "Dungeons · Healer",
+  "source": "hypixelskyblock.minecraft.wiki class guides (Mage RCM/LCM, Archer, Berserk, Tank, Healer, Master Mode; edited Nov 2026), SkyBlock 0.26.1 and 0.27 patch notes, hypixel.net guides 2024-2026; researched 2026-11-29",
+  "tiers": [
+    {
+      "name": "F1-F4",
+      "requires": "Catacombs 1+ (F1)",
+      "needs": [
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "MENDER_FEDORA",
+            "MENDER_HELMET"
+          ],
+          "note": "Mender Fedora from F3"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "STRONG_DRAGON_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "STRONG_DRAGON_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "STRONG_DRAGON_BOOTS"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "BAT_WAND",
+            "HYPER_CLEAVER",
+            "SUPER_CLEAVER"
+          ],
+          "note": "rush F4 for the Spirit Sceptre"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:BLACK_CAT"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5-F7",
+      "requires": "Catacombs 14+ (F5), F7 needs 24",
+      "needs": [
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "REAPER_MASK",
+            "MENDER_CROWN"
+          ]
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE",
+            "SHADOW_ASSASSIN_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS",
+            "SHADOW_ASSASSIN_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS",
+            "SHADOW_ASSASSIN_BOOTS"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "JUJU_SHORTBOW",
+            "GIANT_CLEAVER",
+            "HYPERION"
+          ]
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "FLORID_ZOMBIE_SWORD"
+          ],
+          "note": "+2 charges for Healers"
+        },
+        {
+          "label": "Gloves",
+          "anyOf": [
+            "SOULWEAVER_GLOVES"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:JELLYFISH",
+            "PET:GOLDEN_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M1-M4",
+      "requires": "Catacombs 26+ for M1 (0.27; the wiki still says 24)",
+      "needs": [
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "GOLD_NECRON_HEAD",
+            "SPIRIT_MASK"
+          ],
+          "note": "or that floor's boss head"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "TERMINATOR",
+            "JUJU_SHORTBOW"
+          ]
+        },
+        {
+          "label": "Thorn stun (M4)",
+          "anyOf": [
+            "TRIBAL_SPEAR"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:ENDER_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M5-M7",
+      "requires": "Catacombs 34+ for M5 (0.27; the wiki still says 32)",
+      "needs": [
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_LIVID_HEAD",
+            "GOLD_LIVID_HEAD",
+            "DIAMOND_NECRON_HEAD"
+          ],
+          "note": "Livid heads on M5"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "TERMINATOR"
+          ]
+        },
+        {
+          "label": "Pre-device (M7)",
+          "anyOf": [
+            "BONZO_MASK"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "dungeon_tank",
+  "name": "Dungeons · Tank",
+  "source": "hypixelskyblock.minecraft.wiki class guides (Mage RCM/LCM, Archer, Berserk, Tank, Healer, Master Mode; edited Nov 2026), SkyBlock 0.26.1 and 0.27 patch notes, hypixel.net guides 2024-2026; researched 2026-11-29",
+  "tiers": [
+    {
+      "name": "F1-F4",
+      "requires": "Catacombs 1+ (F1)",
+      "needs": [
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "HOLY_DRAGON_CHESTPLATE",
+            "OLD_DRAGON_CHESTPLATE"
+          ],
+          "note": "Old Dragon until Holy Dragon"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "HOLY_DRAGON_LEGGINGS",
+            "OLD_DRAGON_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "HOLY_DRAGON_BOOTS",
+            "OLD_DRAGON_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "BONZO_MASK",
+            "HOLY_DRAGON_HELMET",
+            "OLD_DRAGON_HELMET"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "EARTH_SHARD",
+            "HYPER_CLEAVER",
+            "SUPER_CLEAVER"
+          ],
+          "note": "Earthen Blade breaks crypts without Superboom"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:BLUE_WHALE",
+            "PET:TURTLE",
+            "PET:BEE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5-F7",
+      "requires": "Catacombs 14+ (F5), F7 needs 24",
+      "needs": [
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "TANK_WITHER_CHESTPLATE",
+            "NECROMANCER_LORD_CHESTPLATE"
+          ],
+          "note": "Necromancer Lord at F6, Goldor's at F7"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "TANK_WITHER_LEGGINGS",
+            "NECROMANCER_LORD_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "TANK_WITHER_BOOTS",
+            "NECROMANCER_LORD_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "REAPER_MASK",
+            "REVIVED_HEART"
+          ],
+          "note": "Reaper Mask (Catacombs 24) is the tank helmet"
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "GLOOMLOCK_GRIMOIRE",
+            "WAND_OF_ATONEMENT",
+            "FLORID_ZOMBIE_SWORD"
+          ]
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "ASTRAEA",
+            "HYPERION",
+            "JUJU_SHORTBOW"
+          ]
+        },
+        {
+          "label": "Necklace",
+          "anyOf": [
+            "BONE_NECKLACE",
+            "BALLOON_SNAKE"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:ANKYLOSAURUS",
+            "PET:BLUE_WHALE"
+          ],
+          "note": "Ankylosaurus is the best tank pet; Baby Yeti is out of date"
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M1-M4",
+      "requires": "Catacombs 26+ for M1 (0.27; the wiki still says 24)",
+      "needs": [
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "TANK_WITHER_CHESTPLATE"
+          ],
+          "note": "a 'true tank': Goldor's only"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "TANK_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "TANK_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "SPIRIT_MASK",
+            "BONZO_MASK"
+          ],
+          "note": "Spirit Mask needs an M4 completion"
+        },
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "TERMINATOR",
+            "JUJU_SHORTBOW"
+          ]
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "GLOOMLOCK_GRIMOIRE"
+          ]
+        },
+        {
+          "label": "Necklace",
+          "anyOf": [
+            "BONE_NECKLACE"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:BLUE_WHALE",
+            "PET:TURTLE",
+            "PET:ANKYLOSAURUS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M5-M7",
+      "requires": "Catacombs 34+ for M5 (0.27; the wiki still says 32)",
+      "needs": [
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "TANK_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "TANK_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "TANK_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "REAPER_MASK"
+          ]
+        },
+        {
+          "label": "Clear weapon",
+          "anyOf": [
+            "TERMINATOR"
+          ],
+          "note": "a clear set is required from M5"
+        },
+        {
+          "label": "Melee",
+          "anyOf": [
+            "ASTRAEA",
+            "HYPERION"
+          ]
+        },
+        {
+          "label": "Power orb",
+          "anyOf": [
+            "PLASMAFLUX_POWER_ORB"
+          ]
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "GLOOMLOCK_GRIMOIRE"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:ANKYLOSAURUS"
+          ]
+        }
+      ]
+    }
+  ]
+}

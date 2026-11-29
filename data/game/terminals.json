@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "order": "^Click in order!$",
+  "color": "^Select all the (?<color>[A-Z ]+) items!$",
+  "startsWith": "^What starts with: '(?<letter>[A-Z])'\\?$",
+  "lights": "^Correct all the panes!$",
+  "same": "^Change all to same color!$",
+  "colorNames": { "SILVER": "light_gray" },
+  "colorItems": ["_dye", "_wool", "_stained_glass", "_terracotta", "_concrete", "_carpet"],
+  "dyeItems": {
+    "minecraft:bone_meal": "white",
+    "minecraft:lapis_lazuli": "blue",
+    "minecraft:cocoa_beans": "brown",
+    "minecraft:ink_sac": "black"
+  },
+  "orderDone": "minecraft:lime_stained_glass_pane",
+  "orderShown": 3,
+  "lightsOff": "minecraft:red_stained_glass_pane",
+  "sameOrder": [
+    "minecraft:red_stained_glass_pane",
+    "minecraft:orange_stained_glass_pane",
+    "minecraft:yellow_stained_glass_pane",
+    "minecraft:green_stained_glass_pane",
+    "minecraft:blue_stained_glass_pane"
+  ]
+}

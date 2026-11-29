@@ -1,0 +1,219 @@
+{
+  "id": "dungeon_archer",
+  "name": "Dungeons · Archer",
+  "source": "hypixelskyblock.minecraft.wiki class guides (Mage RCM/LCM, Archer, Berserk, Tank, Healer, Master Mode; edited Nov 2026), SkyBlock 0.26.1 and 0.27 patch notes, hypixel.net guides 2024-2026; researched 2026-11-29",
+  "tiers": [
+    {
+      "name": "F1-F4",
+      "requires": "Catacombs 1+ (F1)",
+      "needs": [
+        {
+          "label": "Bow",
+          "anyOf": [
+            "MACHINE_GUN_BOW",
+            "DRAGON_SHORTBOW"
+          ],
+          "note": "the guide suggests Berserk until you own a strong bow"
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "UNSTABLE_DRAGON_HELMET",
+            "SKELETON_SOLDIER_HELMET"
+          ]
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "UNSTABLE_DRAGON_CHESTPLATE",
+            "SKELETON_SOLDIER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "UNSTABLE_DRAGON_LEGGINGS",
+            "SKELETON_SOLDIER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "THORNS_BOOTS",
+            "UNSTABLE_DRAGON_BOOTS",
+            "SKELETON_SOLDIER_BOOTS"
+          ],
+          "note": "Spirit Boots from F4"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:SKELETON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5-F7",
+      "requires": "Catacombs 14+ (F5), F7 needs 24",
+      "needs": [
+        {
+          "label": "Bow",
+          "anyOf": [
+            "JUJU_SHORTBOW",
+            "MOSQUITO_BOW"
+          ],
+          "note": "Mosquito Shortbow is the best budget bow since 0.26.1; Juju needs 450+ Accessory Power"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE",
+            "SHADOW_ASSASSIN_CHESTPLATE"
+          ],
+          "note": "Shadow Assassin at F5, Necron's at F7"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS",
+            "SHADOW_ASSASSIN_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS",
+            "SHADOW_ASSASSIN_BOOTS"
+          ]
+        },
+        {
+          "label": "Single target",
+          "anyOf": [
+            "DEATH_BOW",
+            "BONE_BOOMERANG"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:ENDER_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M1-M4",
+      "requires": "Catacombs 26+ for M1 (0.27; the wiki still says 24)",
+      "needs": [
+        {
+          "label": "Bow",
+          "anyOf": [
+            "TERMINATOR",
+            "JUJU_SHORTBOW"
+          ],
+          "note": "Terminator is required from M3"
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "GOLD_NECRON_HEAD"
+          ],
+          "note": "or that floor's boss head (M3 Professor, M4 Thorn)"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE",
+            "SKELETON_MASTER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Power orb",
+          "anyOf": [
+            "PLASMAFLUX_POWER_ORB",
+            "OVERFLUX_POWER_ORB"
+          ],
+          "note": "M4"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:ENDER_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M5-M7",
+      "requires": "Catacombs 34+ for M5 (0.27; the wiki still says 32)",
+      "needs": [
+        {
+          "label": "Bow",
+          "anyOf": [
+            "TERMINATOR"
+          ],
+          "note": "Duplex boss bow plus a second, Soul Eater, clearing bow"
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "DIAMOND_LIVID_HEAD"
+          ],
+          "note": "Diamond Livid Head on M5"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE",
+            "SKELETON_MASTER_CHESTPLATE"
+          ],
+          "note": "Skeleton Master saves arrows on M7"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Single target",
+          "anyOf": [
+            "DEATH_BOW",
+            "BONE_BOOMERANG"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:ENDER_DRAGON",
+            "PET:GOLDEN_DRAGON"
+          ],
+          "note": "Ender Dragon for the M7 dragons"
+        }
+      ]
+    }
+  ]
+}

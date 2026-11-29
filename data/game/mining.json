@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mineshaft": {
+    "modes": ["mineshaft"],
+    "section": "Frozen Corpses",
+    "line": "^(?<corpse>\\w+): (?<state>NOT LOOTED|LOOTED)$",
+    "looted": "LOOTED",
+    "labelRange": 48,
+    "corpses": [
+      { "name": "Lapis", "helmet": "LAPIS_ARMOR_HELMET", "color": "5555FF" },
+      { "name": "Tungsten", "helmet": "MINERAL_HELMET", "key": "TUNGSTEN_KEY", "keyName": "Tungsten Key", "color": "AAAAAA" },
+      { "name": "Umber", "helmet": "ARMOR_OF_YOG_HELMET", "key": "UMBER_KEY", "keyName": "Umber Key", "color": "FFAA00" },
+      { "name": "Vanguard", "helmet": "VANGUARD_HELMET", "key": "SKELETON_KEY", "keyName": "Skeleton Key", "color": "FFFFFF" }
+    ]
+  },
+  "hollows": {
+    "modes": ["crystal_hollows"],
+    "min": 202,
+    "max": 823,
+    "center": 513,
+    "magmaBelow": 65,
+    "zones": [
+      { "name": "Jungle", "east": false, "south": false, "color": "2F6B3A" },
+      { "name": "Mithril Deposits", "east": true, "south": false, "color": "3D7D7A" },
+      { "name": "Goblin Holdout", "east": false, "south": true, "color": "8A6A2E" },
+      { "name": "Precursor Remnants", "east": true, "south": true, "color": "4F5F8A" }
+    ],
+    "places": ["Jungle Temple", "Mines of Divan", "Goblin Queen's Den", "Lost Precursor City", "Khazad-dûm", "Fairy Grotto", "Dragon's Lair"]
+  }
+}

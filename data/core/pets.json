@@ -3,13 +3,13 @@
     "stat": "FARMING_FORTUNE",
     "rarityMinLevel": { "EPIC": 0.0, "LEGENDARY": 0.0, "MYTHIC": 0.0 },
     "rarityMaxLevel": { "EPIC": 120.0, "LEGENDARY": 150.0, "MYTHIC": 200.0 },
-    "heldItemStats": { "YELLOW_BANDANA": { "FARMING_FORTUNE": 4.0 } }
+    "heldItemStats": { "YELLOW_BANDANA": { "FARMING_FORTUNE": 30.0 } }
   },
   "MOOSHROOM_COW": {
     "stat": "FARMING_FORTUNE",
     "rarityMinLevel": { "EPIC": 0.0, "LEGENDARY": 0.0, "MYTHIC": 0.0 },
     "rarityMaxLevel": { "EPIC": 80.0, "LEGENDARY": 100.0, "MYTHIC": 120.0 },
-    "heldItemStats": { "YELLOW_BANDANA": { "FARMING_FORTUNE": 4.0 } }
+    "heldItemStats": { "YELLOW_BANDANA": { "FARMING_FORTUNE": 30.0 } }
   },
   "ROSE_DRAGON": {
     "stat": "FARMING_FORTUNE",

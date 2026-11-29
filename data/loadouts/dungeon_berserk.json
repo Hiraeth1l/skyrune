@@ -1,0 +1,231 @@
+{
+  "id": "dungeon_berserk",
+  "name": "Dungeons · Berserk",
+  "source": "hypixelskyblock.minecraft.wiki class guides (Mage RCM/LCM, Archer, Berserk, Tank, Healer, Master Mode; edited Nov 2026), SkyBlock 0.26.1 and 0.27 patch notes, hypixel.net guides 2024-2026; researched 2026-11-29",
+  "tiers": [
+    {
+      "name": "F1-F4",
+      "requires": "Catacombs 1+ (F1)",
+      "needs": [
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "ASPECT_OF_THE_DRAGON",
+            "HYPER_CLEAVER",
+            "SUPER_CLEAVER"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "STRONG_DRAGON_HELMET",
+            "UNSTABLE_DRAGON_HELMET"
+          ],
+          "note": "Superior Dragon is usually poor value"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "STRONG_DRAGON_CHESTPLATE",
+            "UNSTABLE_DRAGON_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "STRONG_DRAGON_LEGGINGS",
+            "UNSTABLE_DRAGON_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "STRONG_DRAGON_BOOTS",
+            "UNSTABLE_DRAGON_BOOTS"
+          ]
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "FLORID_ZOMBIE_SWORD"
+          ],
+          "note": "required early"
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:LION",
+            "PET:WITHER_SKELETON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5-F7",
+      "requires": "Catacombs 14+ (F5), F7 needs 24",
+      "needs": [
+        {
+          "label": "Weapon",
+          "anyOf": [
+            "GIANTS_SWORD",
+            "GIANT_CLEAVER",
+            "BOUQUET_OF_LIES"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "GOLD_NECRON_HEAD",
+            "SHADOW_ASSASSIN_HELMET"
+          ],
+          "note": "Diamond Necron Head is the best dungeon helmet"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE",
+            "SHADOW_ASSASSIN_CHESTPLATE"
+          ],
+          "note": "Shadow Assassin first, then 2-3 Necron's"
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS",
+            "SHADOW_ASSASSIN_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS",
+            "SHADOW_ASSASSIN_BOOTS"
+          ]
+        },
+        {
+          "label": "Healing",
+          "anyOf": [
+            "FLORID_ZOMBIE_SWORD"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:ENDER_DRAGON"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M1-M4",
+      "requires": "Catacombs 26+ for M1 (0.27; the wiki still says 24)",
+      "needs": [
+        {
+          "label": "Ranged",
+          "anyOf": [
+            "TERMINATOR",
+            "JUJU_SHORTBOW"
+          ],
+          "note": "Juju works up to M3; Terminator from M4"
+        },
+        {
+          "label": "Melee",
+          "anyOf": [
+            "DARK_CLAYMORE",
+            "GIANTS_SWORD"
+          ],
+          "note": "Giant's Sword to M3, Dark Claymore from M4"
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "GOLD_NECRON_HEAD"
+          ],
+          "note": "or that floor's boss head"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:ENDER_DRAGON",
+            "PET:LION"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Master Mode M5-M7",
+      "requires": "Catacombs 34+ for M5 (0.27; the wiki still says 32)",
+      "needs": [
+        {
+          "label": "Ranged",
+          "anyOf": [
+            "TERMINATOR"
+          ],
+          "note": "even a true Berserk needs a Terminator from M5"
+        },
+        {
+          "label": "Melee",
+          "anyOf": [
+            "DARK_CLAYMORE"
+          ]
+        },
+        {
+          "label": "Helmet",
+          "anyOf": [
+            "DIAMOND_NECRON_HEAD",
+            "DIAMOND_LIVID_HEAD",
+            "GOLD_LIVID_HEAD"
+          ],
+          "note": "Livid heads on M5"
+        },
+        {
+          "label": "Chestplate",
+          "anyOf": [
+            "POWER_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "label": "Leggings",
+          "anyOf": [
+            "POWER_WITHER_LEGGINGS"
+          ]
+        },
+        {
+          "label": "Boots",
+          "anyOf": [
+            "SPEED_WITHER_BOOTS"
+          ]
+        },
+        {
+          "label": "Pet",
+          "anyOf": [
+            "PET:GOLDEN_DRAGON",
+            "PET:ENDER_DRAGON"
+          ],
+          "note": "Golden Dragon required late"
+        }
+      ]
+    }
+  ]
+}

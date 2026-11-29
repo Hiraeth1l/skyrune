@@ -16,7 +16,7 @@
   },
   "targetReforge": { "ARMOR": "mossy", "TOOL": "blessed", "EQUIPMENT": "rooted" },
   "targetEnchants": {
-    "ARMOR": { "pesterminator": 5 },
+    "ARMOR": { "pesterminator": 6 },
     "TOOL": { "harvesting": 6, "cultivating": 10, "dedication": 4, "replenish": 1 },
     "EQUIPMENT": { "green_thumb": 5 }
   },
@@ -28,6 +28,12 @@
     { "type": "ROSE_DRAGON", "rarities": ["LEGENDARY","MYTHIC"], "heldItems": [] }
   ],
   "accessoryCandidates": ["HELIANTHUS_RELIC"],
+  "cropNames": {
+    "WHEAT": "Wheat", "CARROT_ITEM": "Carrot", "POTATO_ITEM": "Potato", "PUMPKIN": "Pumpkin",
+    "MELON": "Melon Slice", "MUSHROOM_COLLECTION": "Mushroom", "CACTUS": "Cactus", "SUGAR_CANE": "Sugar Cane",
+    "NETHER_STALK": "Nether Wart", "INK_SACK:3": "Cocoa Beans",
+    "DOUBLE_PLANT": "Sunflower", "MOONFLOWER": "Moonflower", "WILD_ROSE": "Wild Rose"
+  },
   "attributes": [
     { "id": "infiltration", "name": "Infiltration", "levelByTier": { "budget": 0, "maxed": 5, "hypermax": 10 }, "tradeableShardId": "SHARD_TERMITE" },
     { "id": "lunar_power", "name": "Lunar Power", "levelByTier": { "budget": 0, "maxed": 5, "hypermax": 10 }, "tradeableShardId": "SHARD_LUNAR_MOTH" },
