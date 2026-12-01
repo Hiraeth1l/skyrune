@@ -1,0 +1,1459 @@
+{
+ "schema": 1,
+ "source": "Egg spots from SkyHanni-REPO constants/HoppityEggLocations.json (MIT).",
+ "islands": [
+  {
+   "mode": "foraging_1",
+   "name": "The Park",
+   "spots": [
+    {
+     "id": "foraging_birch_launch_pad",
+     "x": -264,
+     "y": 84,
+     "z": -21
+    },
+    {
+     "id": "foraging_flower_pot",
+     "x": -303,
+     "y": 81,
+     "z": 4
+    },
+    {
+     "id": "foraging_rainmaker",
+     "x": -305,
+     "y": 76,
+     "z": -82
+    },
+    {
+     "id": "foraging_pond_bridge",
+     "x": -316,
+     "y": 75,
+     "z": -51
+    },
+    {
+     "id": "foraging_lonely_island",
+     "x": -336,
+     "y": 90,
+     "z": 77
+    },
+    {
+     "id": "foraging_race",
+     "x": -364,
+     "y": 89,
+     "z": 42
+    },
+    {
+     "id": "foraging_cultist",
+     "x": -366,
+     "y": 102,
+     "z": -94
+    },
+    {
+     "id": "foraging_nyko",
+     "x": -373,
+     "y": 84,
+     "z": -64
+    },
+    {
+     "id": "foraging_melody",
+     "x": -411,
+     "y": 109,
+     "z": 74
+    },
+    {
+     "id": "foraging_sculpture",
+     "x": -416,
+     "y": 128,
+     "z": -112
+    },
+    {
+     "id": "foraging_islands",
+     "x": -424,
+     "y": 118,
+     "z": -103
+    },
+    {
+     "id": "foraging_clay_tunnel",
+     "x": -435,
+     "y": 107,
+     "z": 43
+    },
+    {
+     "id": "foraging_funk",
+     "x": -454,
+     "y": 111,
+     "z": 30
+    },
+    {
+     "id": "foraging_cobblestone",
+     "x": -460,
+     "y": 119,
+     "z": -83
+    },
+    {
+     "id": "foraging_jungle",
+     "x": -488,
+     "y": 116,
+     "z": -35
+    }
+   ]
+  },
+  {
+   "mode": "hub",
+   "name": "Hub",
+   "spots": [
+    {
+     "id": "hub_big_useless_door",
+     "x": -7,
+     "y": 84,
+     "z": 156
+    },
+    {
+     "id": "hub_shifty_shop",
+     "x": 125,
+     "y": 74,
+     "z": 168
+    },
+    {
+     "id": "hub_wheat_minion",
+     "x": 49,
+     "y": 72,
+     "z": -108
+    },
+    {
+     "id": "hub_blacksmith",
+     "x": 20,
+     "y": 63,
+     "z": -122
+    },
+    {
+     "id": "hub_village_up",
+     "x": -14,
+     "y": 88,
+     "z": -52
+    },
+    {
+     "id": "hub_bazaar",
+     "x": -40,
+     "y": 73,
+     "z": -22
+    },
+    {
+     "id": "hub_mountain",
+     "x": -1,
+     "y": 144,
+     "z": 81
+    },
+    {
+     "id": "hub_foraging_camp",
+     "x": -138,
+     "y": 73,
+     "z": -14
+    },
+    {
+     "id": "hub_castle",
+     "x": -186,
+     "y": 87,
+     "z": 81
+    },
+    {
+     "id": "hub_broken_cage",
+     "x": 161,
+     "y": 71,
+     "z": 157
+    },
+    {
+     "id": "hub_colosseum",
+     "x": 160,
+     "y": 89,
+     "z": 34
+    },
+    {
+     "id": "hub_wizard_tower",
+     "x": 46,
+     "y": 73,
+     "z": 106
+    },
+    {
+     "id": "hub_green_ritual",
+     "x": -121,
+     "y": 75,
+     "z": -178
+    },
+    {
+     "id": "hub_farm",
+     "x": 42,
+     "y": 73,
+     "z": -125
+    },
+    {
+     "id": "hub_mountain_2",
+     "x": -39,
+     "y": 190,
+     "z": 69
+    },
+    {
+     "id": "hub_wilderness",
+     "x": 147,
+     "y": 113,
+     "z": 117
+    },
+    {
+     "id": "hub_fishing_outpost",
+     "x": 149,
+     "y": 69,
+     "z": -41
+    }
+   ]
+  },
+  {
+   "mode": "mining_1",
+   "name": "Gold Mine",
+   "spots": [
+    {
+     "id": "gold_mine_coal_pile",
+     "x": 15,
+     "y": 75,
+     "z": -290
+    },
+    {
+     "id": "gold_mine_crate",
+     "x": -25,
+     "y": 79,
+     "z": -282
+    },
+    {
+     "id": "gold_mine_gold_forger",
+     "x": -30,
+     "y": 74,
+     "z": -293
+    },
+    {
+     "id": "gold_mine_rusty",
+     "x": -25,
+     "y": 78,
+     "z": -328
+    },
+    {
+     "id": "gold_mine_stairs",
+     "x": -18,
+     "y": 62,
+     "z": -353
+    },
+    {
+     "id": "gold_mine_launch_pad",
+     "x": -11,
+     "y": 68,
+     "z": -397
+    },
+    {
+     "id": "gold_mine_fairy_soul",
+     "x": 17,
+     "y": 57,
+     "z": -340
+    },
+    {
+     "id": "gold_mine_fire",
+     "x": -22,
+     "y": 37,
+     "z": -336
+    },
+    {
+     "id": "gold_mine_pickaxe",
+     "x": -19,
+     "y": 25,
+     "z": -305
+    },
+    {
+     "id": "gold_mine_iron_forger",
+     "x": -2,
+     "y": 82,
+     "z": -309
+    },
+    {
+     "id": "gold_mine_windmill",
+     "x": 41,
+     "y": 80,
+     "z": -311
+    },
+    {
+     "id": "gold_mine_lava",
+     "x": -49,
+     "y": 94,
+     "z": -335
+    },
+    {
+     "id": "gold_mine_forge",
+     "x": -44,
+     "y": 77,
+     "z": -303
+    },
+    {
+     "id": "gold_mine_entrance",
+     "x": -15,
+     "y": 104,
+     "z": -313
+    },
+    {
+     "id": "gold_mine_mountain",
+     "x": -19,
+     "y": 143,
+     "z": -361
+    }
+   ]
+  },
+  {
+   "mode": "crystal_hollows",
+   "name": "Crystal Hollows",
+   "spots": [
+    {
+     "id": "crystal_hollows_sisko",
+     "x": 494,
+     "y": 106,
+     "z": 556
+    },
+    {
+     "id": "crystal_hollows_greatforge",
+     "x": 533,
+     "y": 108,
+     "z": 556
+    },
+    {
+     "id": "crystal_hollows_middle",
+     "x": 513,
+     "y": 70,
+     "z": 513
+    },
+    {
+     "id": "crystal_hollows_diamond_essence",
+     "x": 472,
+     "y": 106,
+     "z": 518
+    },
+    {
+     "id": "crystal_hollows_gold_ore",
+     "x": 553,
+     "y": 100,
+     "z": 489
+    },
+    {
+     "id": "crystal_hollows_mithril",
+     "x": 557,
+     "y": 117,
+     "z": 463
+    },
+    {
+     "id": "crystal_hollows_lava",
+     "x": 530,
+     "y": 71,
+     "z": 465
+    },
+    {
+     "id": "crystal_hollows_stairwell",
+     "x": 509,
+     "y": 71,
+     "z": 480
+    },
+    {
+     "id": "crystal_hollows_ledge",
+     "x": 510,
+     "y": 93,
+     "z": 470
+    },
+    {
+     "id": "crystal_hollows_platform",
+     "x": 477,
+     "y": 82,
+     "z": 532
+    },
+    {
+     "id": "crystal_hollows_pillar",
+     "x": 532,
+     "y": 69,
+     "z": 528
+    },
+    {
+     "id": "crystal_hollows_magma_fields",
+     "x": 485,
+     "y": 65,
+     "z": 479
+    },
+    {
+     "id": "crystal_hollows_amethyst",
+     "x": 463,
+     "y": 127,
+     "z": 505
+    },
+    {
+     "id": "crystal_hollows_crystals",
+     "x": 553,
+     "y": 106,
+     "z": 513
+    },
+    {
+     "id": "crystal_hollows_crystal_nucleus",
+     "x": 508,
+     "y": 115,
+     "z": 564
+    }
+   ]
+  },
+  {
+   "mode": "mining_2",
+   "name": "Deep Caverns",
+   "spots": [
+    {
+     "id": "deep_caverns_walter",
+     "x": 24,
+     "y": 156,
+     "z": -38
+    },
+    {
+     "id": "deep_caverns_lapis_miner",
+     "x": -11,
+     "y": 120,
+     "z": 37
+    },
+    {
+     "id": "deep_caverns_pigmen_sign",
+     "x": 1,
+     "y": 110,
+     "z": 45
+    },
+    {
+     "id": "deep_caverns_redstone_miner",
+     "x": 21,
+     "y": 104,
+     "z": 17
+    },
+    {
+     "id": "deep_caverns_diamond_sanctuary",
+     "x": 46,
+     "y": 38,
+     "z": 22
+    },
+    {
+     "id": "deep_caverns_rhys",
+     "x": 31,
+     "y": 12,
+     "z": 13
+    },
+    {
+     "id": "deep_caverns_slimehill",
+     "x": 20,
+     "y": 68,
+     "z": 43
+    },
+    {
+     "id": "deep_caverns_fossil",
+     "x": 38,
+     "y": 12,
+     "z": 20
+    },
+    {
+     "id": "deep_caverns_portal",
+     "x": 4,
+     "y": 148,
+     "z": 88
+    },
+    {
+     "id": "deep_caverns_entrance_top",
+     "x": 11,
+     "y": 176,
+     "z": 58
+    },
+    {
+     "id": "deep_caverns_peak",
+     "x": -34,
+     "y": 207,
+     "z": 38
+    },
+    {
+     "id": "deep_caverns_platform",
+     "x": 22,
+     "y": 159,
+     "z": 27
+    },
+    {
+     "id": "deep_caverns_gunpowder_mines",
+     "x": 56,
+     "y": 151,
+     "z": 23
+    },
+    {
+     "id": "deep_caverns_fire",
+     "x": 1,
+     "y": 153,
+     "z": 37
+    },
+    {
+     "id": "deep_caverns_entrance_steps",
+     "x": 7,
+     "y": 157,
+     "z": 63
+    }
+   ]
+  },
+  {
+   "mode": "farming_1",
+   "name": "The Farming Islands",
+   "spots": [
+    {
+     "id": "farming_skull",
+     "x": 143,
+     "y": 77,
+     "z": -404
+    },
+    {
+     "id": "farming_mason",
+     "x": 174,
+     "y": 78,
+     "z": -357
+    },
+    {
+     "id": "farming_well",
+     "x": 175,
+     "y": 77,
+     "z": -373
+    },
+    {
+     "id": "farming_aqueduct",
+     "x": 116,
+     "y": 87,
+     "z": -222
+    },
+    {
+     "id": "farming_scarecrow",
+     "x": 136,
+     "y": 74,
+     "z": -215
+    },
+    {
+     "id": "farming_moby",
+     "x": 204,
+     "y": 54,
+     "z": -503
+    },
+    {
+     "id": "farming_trappers_den",
+     "x": 284,
+     "y": 102,
+     "z": -573
+    },
+    {
+     "id": "farming_farmer_jon",
+     "x": 163,
+     "y": 92,
+     "z": -599
+    },
+    {
+     "id": "farming_oasis",
+     "x": 256,
+     "y": 184,
+     "z": -564
+    },
+    {
+     "id": "farming_carrots",
+     "x": 142,
+     "y": 90,
+     "z": -300
+    },
+    {
+     "id": "farming_pasture",
+     "x": 152,
+     "y": 72,
+     "z": -217
+    },
+    {
+     "id": "farming_barn",
+     "x": 146,
+     "y": 83,
+     "z": -242
+    },
+    {
+     "id": "farming_windmill",
+     "x": 95,
+     "y": 83,
+     "z": -284
+    },
+    {
+     "id": "farming_oasis_bridge",
+     "x": 142,
+     "y": 70,
+     "z": -453
+    },
+    {
+     "id": "farming_hill",
+     "x": 168,
+     "y": 92,
+     "z": -319
+    }
+   ]
+  },
+  {
+   "mode": "combat_3",
+   "name": "The End",
+   "spots": [
+    {
+     "id": "end_highest_point",
+     "x": -584,
+     "y": 211,
+     "z": -272
+    },
+    {
+     "id": "end_dragon_egg",
+     "x": -672,
+     "y": 77,
+     "z": -276
+    },
+    {
+     "id": "end_race_checkpoint",
+     "x": -778,
+     "y": 101,
+     "z": -300
+    },
+    {
+     "id": "end_dragons_view",
+     "x": -714,
+     "y": 41,
+     "z": -315
+    },
+    {
+     "id": "end_pearl_dealer",
+     "x": -502,
+     "y": 103,
+     "z": -299
+    },
+    {
+     "id": "end_race_stairs",
+     "x": -510,
+     "y": 110,
+     "z": -250
+    },
+    {
+     "id": "end_void_sepulture",
+     "x": -566,
+     "y": 7,
+     "z": -316
+    },
+    {
+     "id": "end_parkour",
+     "x": -600,
+     "y": 21,
+     "z": -255
+    },
+    {
+     "id": "end_peak",
+     "x": -667,
+     "y": 33,
+     "z": -210
+    },
+    {
+     "id": "end_spire",
+     "x": -722,
+     "y": 56,
+     "z": -232
+    },
+    {
+     "id": "end_draconic_altar",
+     "x": -591,
+     "y": 5,
+     "z": -276
+    },
+    {
+     "id": "end_bruiser_hideout",
+     "x": -551,
+     "y": 56,
+     "z": -239
+    },
+    {
+     "id": "end_obsidian_spike",
+     "x": -451,
+     "y": 50,
+     "z": -274
+    },
+    {
+     "id": "end_overlook",
+     "x": -539,
+     "y": 102,
+     "z": -271
+    },
+    {
+     "id": "end_zealots",
+     "x": -661,
+     "y": 5,
+     "z": -248
+    }
+   ]
+  },
+  {
+   "mode": "mining_3",
+   "name": "Dwarven Mines",
+   "spots": [
+    {
+     "id": "dwarven_mines_broadjaw",
+     "x": 13,
+     "y": 201,
+     "z": -150
+    },
+    {
+     "id": "dwarven_mines_emissary",
+     "x": -134,
+     "y": 174,
+     "z": -51
+    },
+    {
+     "id": "dwarven_mines_miners_guild",
+     "x": -73,
+     "y": 222,
+     "z": -139
+    },
+    {
+     "id": "dwarven_mines_lift",
+     "x": -93,
+     "y": 200,
+     "z": -122
+    },
+    {
+     "id": "dwarven_mines_geo",
+     "x": 91,
+     "y": 199,
+     "z": -123
+    },
+    {
+     "id": "dwarven_mines_royal_palace",
+     "x": 126,
+     "y": 197,
+     "z": 187
+    },
+    {
+     "id": "dwarven_mines_hanging_court",
+     "x": 78,
+     "y": 188,
+     "z": 126
+    },
+    {
+     "id": "dwarven_mines_dwarf_statue",
+     "x": 32,
+     "y": 179,
+     "z": 103
+    },
+    {
+     "id": "dwarven_mines_ice_wall",
+     "x": -17,
+     "y": 128,
+     "z": 177
+    },
+    {
+     "id": "dwarven_mines_forge",
+     "x": -2,
+     "y": 147,
+     "z": -52
+    },
+    {
+     "id": "dwarven_mines_goblin_burrows",
+     "x": -146,
+     "y": 144,
+     "z": 148
+    },
+    {
+     "id": "dwarven_mines_gold_gate",
+     "x": 87,
+     "y": 193,
+     "z": -44
+    },
+    {
+     "id": "dwarven_mines_aristocrat_passage",
+     "x": 104,
+     "y": 151,
+     "z": 142
+    },
+    {
+     "id": "dwarven_mines_mist",
+     "x": 36,
+     "y": 128,
+     "z": 50
+    },
+    {
+     "id": "dwarven_mines_crystal",
+     "x": -1,
+     "y": 183,
+     "z": 26
+    }
+   ]
+  },
+  {
+   "mode": "combat_1",
+   "name": "Spider's Den",
+   "spots": [
+    {
+     "id": "spiders_den_top",
+     "x": -200,
+     "y": 174,
+     "z": -313
+    },
+    {
+     "id": "spiders_den_dragon_skeleton",
+     "x": -353,
+     "y": 124,
+     "z": -250
+    },
+    {
+     "id": "spiders_den_archaeologist",
+     "x": -355,
+     "y": 111,
+     "z": -293
+    },
+    {
+     "id": "spiders_den_crimson_isle",
+     "x": -360,
+     "y": 85,
+     "z": -356
+    },
+    {
+     "id": "spiders_den_haymitch",
+     "x": -202,
+     "y": 83,
+     "z": -238
+    },
+    {
+     "id": "spiders_den_sanctuary_egg",
+     "x": -266,
+     "y": 72,
+     "z": -191
+    },
+    {
+     "id": "spiders_den_boulder",
+     "x": -299,
+     "y": 97,
+     "z": -167
+    },
+    {
+     "id": "spiders_den_mushroom",
+     "x": -165,
+     "y": 70,
+     "z": -306
+    },
+    {
+     "id": "spiders_den_spiders",
+     "x": -280,
+     "y": 115,
+     "z": -181
+    },
+    {
+     "id": "spiders_den_house",
+     "x": -283,
+     "y": 129,
+     "z": -185
+    },
+    {
+     "id": "spiders_den_sanctuary_high",
+     "x": -303,
+     "y": 65,
+     "z": -182
+    },
+    {
+     "id": "spiders_den_fossil",
+     "x": -209,
+     "y": 74,
+     "z": -322
+    },
+    {
+     "id": "spiders_den_den",
+     "x": -155,
+     "y": 86,
+     "z": -351
+    },
+    {
+     "id": "spiders_den_relic",
+     "x": -293,
+     "y": 36,
+     "z": -271
+    },
+    {
+     "id": "spiders_den_fairy_soul",
+     "x": -398,
+     "y": 139,
+     "z": -250
+    }
+   ]
+  },
+  {
+   "mode": "crimson_isle",
+   "name": "Crimson Isle",
+   "spots": [
+    {
+     "id": "crimson_isle_entrance",
+     "x": -358,
+     "y": 80,
+     "z": -442
+    },
+    {
+     "id": "crimson_isle_phlegblast",
+     "x": -375,
+     "y": 83,
+     "z": -709
+    },
+    {
+     "id": "crimson_isle_magma_chamber",
+     "x": -376,
+     "y": 63,
+     "z": -802
+    },
+    {
+     "id": "crimson_isle_ashfang",
+     "x": -469,
+     "y": 135,
+     "z": -1020
+    },
+    {
+     "id": "crimson_isle_forgotten_skull",
+     "x": -375,
+     "y": 121,
+     "z": -1009
+    },
+    {
+     "id": "crimson_isle_colosseum",
+     "x": -695,
+     "y": 98,
+     "z": -795
+    },
+    {
+     "id": "crimson_isle_engineer",
+     "x": -289,
+     "y": 127,
+     "z": -985
+    },
+    {
+     "id": "crimson_isle_cathedral",
+     "x": -33,
+     "y": 114,
+     "z": -937
+    },
+    {
+     "id": "crimson_isle_mage_outpost",
+     "x": -295,
+     "y": 93,
+     "z": -689
+    },
+    {
+     "id": "crimson_isle_bladesoul",
+     "x": -270,
+     "y": 83,
+     "z": -496
+    },
+    {
+     "id": "crimson_isle_tao",
+     "x": -237,
+     "y": 108,
+     "z": -605
+    },
+    {
+     "id": "crimson_isle_hero_statue",
+     "x": -62,
+     "y": 107,
+     "z": -811
+    },
+    {
+     "id": "crimson_isle_odger",
+     "x": -376,
+     "y": 207,
+     "z": -809
+    },
+    {
+     "id": "crimson_isle_dragontail_shop",
+     "x": -641,
+     "y": 101,
+     "z": -822
+    },
+    {
+     "id": "crimson_isle_bastion",
+     "x": -631,
+     "y": 141,
+     "z": -926
+    }
+   ]
+  },
+  {
+   "mode": "dungeon_hub",
+   "name": "Dungeon Hub",
+   "spots": [
+    {
+     "id": "dungeon_hub_leaderboards",
+     "x": -18,
+     "y": 87,
+     "z": -27
+    },
+    {
+     "id": "dungeon_hub_croesus",
+     "x": -31,
+     "y": 126,
+     "z": 44
+    },
+    {
+     "id": "dungeon_hub_hub_portal",
+     "x": 16,
+     "y": 125,
+     "z": 3
+    },
+    {
+     "id": "dungeon_hub_never_arriving",
+     "x": -51,
+     "y": 125,
+     "z": 20
+    },
+    {
+     "id": "dungeon_hub_mort",
+     "x": -61,
+     "y": 123,
+     "z": 4
+    },
+    {
+     "id": "dungeon_hub_blacksmith",
+     "x": -53,
+     "y": 120,
+     "z": 8
+    },
+    {
+     "id": "dungeon_hub_selector",
+     "x": -34,
+     "y": 119,
+     "z": 9
+    },
+    {
+     "id": "dungeon_hub_ophelia",
+     "x": -52,
+     "y": 120,
+     "z": -10
+    },
+    {
+     "id": "dungeon_hub_statue",
+     "x": 0,
+     "y": 146,
+     "z": -78
+    },
+    {
+     "id": "dungeon_hub_race",
+     "x": -23,
+     "y": 86,
+     "z": -3
+    },
+    {
+     "id": "dungeon_hub_mushroom",
+     "x": -5,
+     "y": 23,
+     "z": 98
+    },
+    {
+     "id": "dungeon_hub_crystal_core",
+     "x": 5,
+     "y": 11,
+     "z": -1
+    },
+    {
+     "id": "dungeon_hub_precursor_ruins",
+     "x": -138,
+     "y": 21,
+     "z": -7
+    },
+    {
+     "id": "dungeon_hub_catacombs",
+     "x": -52,
+     "y": 156,
+     "z": 0
+    },
+    {
+     "id": "dungeon_hub_entrance",
+     "x": 0,
+     "y": 108,
+     "z": 0
+    }
+   ]
+  },
+  {
+   "mode": "fishing_1",
+   "name": "Backwater Bayou",
+   "spots": [
+    {
+     "id": "bayou_wheel",
+     "x": 74,
+     "y": 89,
+     "z": -1
+    },
+    {
+     "id": "bayou_path",
+     "x": 15,
+     "y": 71,
+     "z": -16
+    },
+    {
+     "id": "bayou_dock",
+     "x": 14,
+     "y": 68,
+     "z": 4
+    },
+    {
+     "id": "bayou_smokestacks",
+     "x": 70,
+     "y": 81,
+     "z": -14
+    },
+    {
+     "id": "bayou_bridge",
+     "x": 36,
+     "y": 73,
+     "z": 18
+    },
+    {
+     "id": "bayou_vines",
+     "x": 56,
+     "y": 82,
+     "z": -7
+    },
+    {
+     "id": "bayou_hattie",
+     "x": 17,
+     "y": 71,
+     "z": 21
+    },
+    {
+     "id": "bayou_waterfall",
+     "x": 37,
+     "y": 73,
+     "z": -23
+    },
+    {
+     "id": "bayou_lilypad",
+     "x": 24,
+     "y": 68,
+     "z": -10
+    },
+    {
+     "id": "bayou_ship",
+     "x": -11,
+     "y": 73,
+     "z": -5
+    },
+    {
+     "id": "bayou_joel",
+     "x": 4,
+     "y": 68,
+     "z": 7
+    },
+    {
+     "id": "bayou_roddy",
+     "x": 25,
+     "y": 79,
+     "z": -25
+    },
+    {
+     "id": "bayou_pipe",
+     "x": 59,
+     "y": 80,
+     "z": 3
+    },
+    {
+     "id": "bayou_gear",
+     "x": 61,
+     "y": 87,
+     "z": 23
+    },
+    {
+     "id": "bayou_cave",
+     "x": 23,
+     "y": 61,
+     "z": -33
+    }
+   ]
+  },
+  {
+   "mode": "foraging_2",
+   "name": "Galatea",
+   "spots": [
+    {
+     "id": "foraging_2_launch_pad",
+     "x": -539,
+     "y": 115,
+     "z": -30
+    },
+    {
+     "id": "foraging_2_amaury",
+     "x": -578,
+     "y": 109,
+     "z": -1
+    },
+    {
+     "id": "foraging_2_swoop",
+     "x": -581,
+     "y": 113,
+     "z": -25
+    },
+    {
+     "id": "foraging_2_condenser",
+     "x": -592,
+     "y": 113,
+     "z": 5
+    },
+    {
+     "id": "foraging_2_banker",
+     "x": -599,
+     "y": 113,
+     "z": -34
+    },
+    {
+     "id": "foraging_2_library",
+     "x": -604,
+     "y": 107,
+     "z": 10
+    },
+    {
+     "id": "foraging_2_david",
+     "x": -606,
+     "y": 117,
+     "z": -8
+    },
+    {
+     "id": "foraging_2_campfire",
+     "x": -627,
+     "y": 117,
+     "z": 48
+    },
+    {
+     "id": "foraging_2_high_tree",
+     "x": -678,
+     "y": 132,
+     "z": -81
+    },
+    {
+     "id": "foraging_2_cave",
+     "x": -688,
+     "y": 88,
+     "z": 12
+    },
+    {
+     "id": "foraging_2_spruce_bridge",
+     "x": -692,
+     "y": 113,
+     "z": -23
+    },
+    {
+     "id": "foraging_2_steps",
+     "x": -692,
+     "y": 120,
+     "z": 5
+    },
+    {
+     "id": "foraging_2_sawyer",
+     "x": -698,
+     "y": 126,
+     "z": 80
+    },
+    {
+     "id": "foraging_2_murkwater",
+     "x": -704,
+     "y": 171,
+     "z": 1
+    },
+    {
+     "id": "foraging_2_vine",
+     "x": -733,
+     "y": 95,
+     "z": -44
+    }
+   ]
+  },
+  {
+   "mode": "fishing_2",
+   "name": "Lotus Atoll",
+   "spots": [
+    {
+     "id": "lotus_pond",
+     "x": 16,
+     "y": 75,
+     "z": 31
+    },
+    {
+     "id": "lotus_temple",
+     "x": 31,
+     "y": 141,
+     "z": -66
+    },
+    {
+     "id": "lotus_cave",
+     "x": 90,
+     "y": 69,
+     "z": -24
+    },
+    {
+     "id": "lotus_stairway",
+     "x": 25,
+     "y": 74,
+     "z": -39
+    },
+    {
+     "id": "lotus_bridge",
+     "x": 23,
+     "y": 66,
+     "z": -21
+    },
+    {
+     "id": "lotus_lily_pad",
+     "x": 62,
+     "y": 66,
+     "z": 24
+    },
+    {
+     "id": "lotus_waterfall",
+     "x": 92,
+     "y": 85,
+     "z": 2
+    },
+    {
+     "id": "lotus_cherry",
+     "x": 84,
+     "y": 97,
+     "z": 18
+    },
+    {
+     "id": "lotus_entrance",
+     "x": -7,
+     "y": 71,
+     "z": -4
+    },
+    {
+     "id": "lotus_kay",
+     "x": 21,
+     "y": 83,
+     "z": -45
+    },
+    {
+     "id": "lotus_flower",
+     "x": 32,
+     "y": 67,
+     "z": 1
+    },
+    {
+     "id": "lotus_path",
+     "x": 8,
+     "y": 71,
+     "z": -11
+    },
+    {
+     "id": "lotus_beach",
+     "x": 58,
+     "y": 67,
+     "z": -40
+    },
+    {
+     "id": "lotus_treasure",
+     "x": 77,
+     "y": 72,
+     "z": -6
+    },
+    {
+     "id": "lotus_jessica",
+     "x": 63,
+     "y": 61,
+     "z": -6
+    }
+   ]
+  },
+  {
+   "mode": "foraging_3",
+   "name": "Torrhus Canyon",
+   "spots": [
+    {
+     "id": "foraging_3_blimp",
+     "x": -740,
+     "y": 98,
+     "z": 180
+    },
+    {
+     "id": "foraging_3_prismarine",
+     "x": -758,
+     "y": 98,
+     "z": 251
+    },
+    {
+     "id": "foraging_3_totem_pole",
+     "x": -691,
+     "y": 102,
+     "z": 184
+    },
+    {
+     "id": "foraging_3_waterfall",
+     "x": -621,
+     "y": 105,
+     "z": 200
+    },
+    {
+     "id": "foraging_3_mushroom_cave",
+     "x": -559,
+     "y": 98,
+     "z": 236
+    },
+    {
+     "id": "foraging_3_island_entrance",
+     "x": -718,
+     "y": 96,
+     "z": 139
+    },
+    {
+     "id": "foraging_3_bridge",
+     "x": -702,
+     "y": 137,
+     "z": 149
+    },
+    {
+     "id": "foraging_3_honeys_stash",
+     "x": -564,
+     "y": 103,
+     "z": 200
+    },
+    {
+     "id": "foraging_3_beacon",
+     "x": -597,
+     "y": 125,
+     "z": 203
+    },
+    {
+     "id": "foraging_3_amethyst",
+     "x": -534,
+     "y": 100,
+     "z": 213
+    },
+    {
+     "id": "foraging_3_honey",
+     "x": -629,
+     "y": 99,
+     "z": 229
+    },
+    {
+     "id": "foraging_3_great_helix_tree",
+     "x": -533,
+     "y": 110,
+     "z": 275
+    },
+    {
+     "id": "foraging_3_big_nest",
+     "x": -601,
+     "y": 173,
+     "z": 235
+    },
+    {
+     "id": "foraging_3_campsite",
+     "x": -681,
+     "y": 82,
+     "z": 287
+    },
+    {
+     "id": "foraging_3_torrhus_springs",
+     "x": -652,
+     "y": 161,
+     "z": 190
+    }
+   ]
+  }
+ ],
+ "shown": 3
+}

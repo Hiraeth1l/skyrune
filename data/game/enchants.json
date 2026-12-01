@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "source": "NotEnoughUpdates 1.8.9 default enchant colours (NEUConfig.createDefaultEnchantColours): checked in order, the first rule an enchant matches colours it.",
+  "rules": [
+    {
+      "name": "[a-zA-Z\\- ]+",
+      "op": ">",
+      "level": 9,
+      "colour": "#FFAA00"
+    },
+    {
+      "name": "[a-zA-Z\\- ]+",
+      "op": ">",
+      "level": 6,
+      "colour": "#FF5555"
+    },
+    {
+      "name": "[a-zA-Z\\- ]+",
+      "op": ">",
+      "level": 5,
+      "colour": "#AA00AA"
+    },
+    {
+      "name": "Experience",
+      "op": ">",
+      "level": 3,
+      "colour": "#AA00AA"
+    },
+    {
+      "name": "Life Steal",
+      "op": ">",
+      "level": 3,
+      "colour": "#AA00AA"
+    },
+    {
+      "name": "Scavenger",
+      "op": ">",
+      "level": 3,
+      "colour": "#AA00AA"
+    },
+    {
+      "name": "Looting",
+      "op": ">",
+      "level": 3,
+      "colour": "#AA00AA"
+    }
+  ]
+}

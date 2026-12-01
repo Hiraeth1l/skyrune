@@ -1,6 +1,2677 @@
 {
-  "infiltration": { "stat": "FARMING_FORTUNE", "perLevel": 3.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
-  "lunar_power":  { "stat": "FARMING_FORTUNE", "perLevel": 5.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
-  "solar_power":  { "stat": "FARMING_FORTUNE", "perLevel": 5.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] },
-  "ultimate_dna": { "stat": "FARMING_FORTUNE", "perLevel": 1.0, "shardsToLevel": [0,4,8,14,22,32,44,58,74,96,124] }
+  "source": "Names, rarities, shards and shards per level from NotEnoughUpdates-REPO constants/attribute_shards.json (MIT). Descriptions are each shard's in-game text from NEU's item files. Stats per level and when they apply are Skyrune's, from that text.",
+  "levelling": {
+    "COMMON": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      14,
+      18,
+      24
+    ],
+    "UNCOMMON": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16
+    ],
+    "RARE": [
+      1,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      6,
+      8,
+      12
+    ],
+    "EPIC": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      7
+    ],
+    "LEGENDARY": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      5
+    ]
+  },
+  "attributes": {
+    "accessory_size": {
+      "name": "Accessory Size",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEONRING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1 extra Accessory Bag slots."
+    },
+    "airborne_resistance": {
+      "name": "Airborne Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_BLUE_JAY",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Airborne mobs."
+    },
+    "airborne_ruler": {
+      "name": "Airborne Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BLUEBIRD",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Airborne mobs."
+    },
+    "almighty": {
+      "name": "Almighty Echo",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_MOLTHORN",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Unlimited\" Attributes are +5% stronger."
+    },
+    "animal_expertise": {
+      "name": "Animal Expertise",
+      "rarity": "RARE",
+      "shard": "SHARD_BAMBLOOM",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10  Foraging Fortune."
+    },
+    "animal_fortune": {
+      "name": "Animal Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_WILD_HOG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Animal mobs."
+    },
+    "animal_resistance": {
+      "name": "Animal Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_HOWLING_SPIRIT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Animal mobs."
+    },
+    "animal_ruler": {
+      "name": "Animal Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SPRAWL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Animal mobs."
+    },
+    "aquatic_fortune": {
+      "name": "Aquatic Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_GIANT_WATER_BUG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Aquatic mobs."
+    },
+    "aquatic_resistance": {
+      "name": "Aquatic Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_DUMPSTER_DIVER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Aquatic mobs."
+    },
+    "arachno": {
+      "name": "Arthropod Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_FLAMING_SPIDER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Arthropod mobs."
+    },
+    "arachno_resistance": {
+      "name": "Arthropod Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_VORACIOUS_SPIDER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Arthropod mobs."
+    },
+    "arcane_fortune": {
+      "name": "Arcane Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEONWALL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Arcane mobs."
+    },
+    "arcane_resistance": {
+      "name": "Arcane Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_BRINELING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Arcane mobs."
+    },
+    "arcane_ruler": {
+      "name": "Arcane Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_DUPLICO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Arcane mobs."
+    },
+    "arthropod_fortune": {
+      "name": "Arthropod Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_BLACK_WIDOW",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Arthropod mobs."
+    },
+    "atomized_crystals": {
+      "name": "Atomized Crystals",
+      "rarity": "RARE",
+      "shard": "SHARD_THYST",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% extra Gemstone Powder."
+    },
+    "atomized_glacite": {
+      "name": "Atomized Glacite",
+      "rarity": "RARE",
+      "shard": "SHARD_STALAGMIGHT",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% extra Glacite Powder."
+    },
+    "atomized_mithril": {
+      "name": "Atomized Mithril",
+      "rarity": "RARE",
+      "shard": "SHARD_STAR_SENTRY",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% extra Mithril Powder."
+    },
+    "atomized_whispers": {
+      "name": "Atomized Whispers",
+      "rarity": "RARE",
+      "shard": "SHARD_PANGOLIN",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% extra Whispers."
+    },
+    "attack_speed": {
+      "name": "Attack Speed",
+      "rarity": "EPIC",
+      "shard": "SHARD_BURNINGSOUL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Attack Speed."
+    },
+    "axe_cooldown": {
+      "name": "Axe Cooldown",
+      "rarity": "RARE",
+      "shard": "SHARD_DRYBARK",
+      "stats": {},
+      "when": "always",
+      "description": "Reduces the cooldown of throwing your Axe by +1%."
+    },
+    "bartender_discount": {
+      "name": "Bartender Discount",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BLOODBAT",
+      "stats": {},
+      "when": "always",
+      "description": "Reduces the cost of items in the Bartender's Shop by +1%."
+    },
+    "battle_arachnid": {
+      "name": "Battle Arachnid",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_AREITA",
+      "stats": {},
+      "when": "always",
+      "description": "Your Spider Pet and Tarantula Pet gain +2  Crit Damage."
+    },
+    "battle_experience": {
+      "name": "Battle Experience",
+      "rarity": "RARE",
+      "shard": "SHARD_FALCON",
+      "stats": {},
+      "when": "always",
+      "description": "Pets gain +1% more EXP from Combat."
+    },
+    "battle_frog": {
+      "name": "Battle Frog",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_RANA",
+      "stats": {},
+      "when": "always",
+      "description": "Your Frog Pet gains +3  Strength."
+    },
+    "battle_tracker": {
+      "name": "Battle Tracker",
+      "rarity": "RARE",
+      "shard": "SHARD_BADGER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking while on Combat Islands."
+    },
+    "bayou_biter": {
+      "name": "Bayou Hook",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TITANOBOA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Double Hook Chance while on Fishing Islands."
+    },
+    "bayou_treasure": {
+      "name": "Bayou Treasure",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_CHEEKY_TIKI",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.1  Treasure Chance while in the Backwater Bayou."
+    },
+    "beacon_zealot": {
+      "name": "Beacon Zealot",
+      "rarity": "RARE",
+      "shard": "SHARD_BEACONMITE",
+      "stats": {},
+      "when": "always",
+      "description": "The effects of Galatea's beacons are +10% stronger on you. Gain a +0.1% chance to find Signal Enhancers in Tree Gifts."
+    },
+    "berry_enjoyer": {
+      "name": "Berry Enjoyer",
+      "rarity": "RARE",
+      "shard": "SHARD_BULLFROG",
+      "stats": {},
+      "when": "always",
+      "description": "Berries have a +10% chance to grant you double points in Starlyn Contests."
+    },
+    "berry_mogul": {
+      "name": "Berry Mogul",
+      "rarity": "EPIC",
+      "shard": "SHARD_FENLORD",
+      "stats": {},
+      "when": "always",
+      "description": "Your Salts last +1% longer."
+    },
+    "big_game_hunter": {
+      "name": "Mythological Tracker",
+      "rarity": "EPIC",
+      "shard": "SHARD_SPHINX",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking on Griffin Burrows."
+    },
+    "bigger_box": {
+      "name": "Bigger Box",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HIDEONCAVE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +5% chance to find an extra item in Treasure Chests and the Crystal Nucleus."
+    },
+    "blazing": {
+      "name": "Infernal Ruler",
+      "rarity": "EPIC",
+      "shard": "SHARD_FLARE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Infernal mobs."
+    },
+    "blazing_fortune": {
+      "name": "Blazing Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_LAVA_FLAME",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Magmatic mobs."
+    },
+    "blazing_resistance": {
+      "name": "Blazing Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_BEZAL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Infernal mobs."
+    },
+    "bone_font": {
+      "name": "Bone Font",
+      "rarity": "RARE",
+      "shard": "SHARD_LAPIS_SKELETON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2% extra chance of finding Level 6+ books or higher in Superpairs."
+    },
+    "bonus_pest_chance": {
+      "name": "Bonus Pest Chance",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_KEELED_SLUG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Bonus Pest Chance."
+    },
+    "book_wisdom": {
+      "name": "Book Wisdom",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_LAPIS_CREEPER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Enchanting Wisdom."
+    },
+    "boot_fisher": {
+      "name": "Boot Fisher",
+      "rarity": "RARE",
+      "shard": "SHARD_MAGGOT",
+      "stats": {},
+      "when": "always",
+      "description": "Junk catches are +1% more likely to be OUTSTANDING."
+    },
+    "breeze": {
+      "name": "Breeze",
+      "rarity": "RARE",
+      "shard": "SHARD_WITHER_SPECTER",
+      "stats": {},
+      "when": "always",
+      "description": "When you haven't been damaged in the last 5s or more, your mana costs are decreased by +1%."
+    },
+    "bucket_greed": {
+      "name": "Bucket Greed",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SEPIALOT",
+      "stats": {},
+      "when": "always",
+      "description": "Your Chums give +10% extra Coins when deposited into any bucket."
+    },
+    "bucket_lover": {
+      "name": "Bucket Lover",
+      "rarity": "COMMON",
+      "shard": "SHARD_CORALOT",
+      "stats": {},
+      "when": "always",
+      "description": "You have a +5% chance to gain extra Chums."
+    },
+    "buckle_fisher": {
+      "name": "Buckle Fisher",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_LITTERBUG",
+      "stats": {},
+      "when": "always",
+      "description": "Junk catches are +1% more likely to be GREAT."
+    },
+    "builder_discount": {
+      "name": "Builder Discount",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_WOODCHUCKER",
+      "stats": {},
+      "when": "always",
+      "description": "Reduces the cost of items in the Builder's Shop by +1%."
+    },
+    "catacomb_box": {
+      "name": "Catacombs Box",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEONGEON",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the quality of boss rewards in The Catacombs by +1."
+    },
+    "catacombs_cap": {
+      "name": "Catacombs Cap",
+      "rarity": "RARE",
+      "shard": "SHARD_FOLF",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your  Speed Cap by +5 while in The Catacombs."
+    },
+    "catacombs_explorer": {
+      "name": "Catacombs Explorer",
+      "rarity": "EPIC",
+      "shard": "SHARD_BONZO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1% more Catacombs XP."
+    },
+    "catacombs_graduate": {
+      "name": "Catacombs Graduate",
+      "rarity": "EPIC",
+      "shard": "SHARD_SCARF",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +2% more Dungeons class experience."
+    },
+    "cave_fishing": {
+      "name": "Cave Fishing",
+      "rarity": "COMMON",
+      "shard": "SHARD_CAVERNFISH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Fishing Speed while on Mining Islands."
+    },
+    "cavern_wisdom": {
+      "name": "Cavern Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_CAVERNSHADE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Mining Wisdom."
+    },
+    "cavernous_tracker": {
+      "name": "Cavernous Tracker",
+      "rarity": "RARE",
+      "shard": "SHARD_ROCKMITE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking while on Mining Islands."
+    },
+    "charmed": {
+      "name": "Charmed",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_NAGA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.05 ❣ Charm Chance."
+    },
+    "cheapstake": {
+      "name": "Cheapstake",
+      "rarity": "COMMON",
+      "shard": "SHARD_COD",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Coins from fishing treasures."
+    },
+    "chocolate_speed": {
+      "name": "Chocolate Speed",
+      "rarity": "COMMON",
+      "shard": "SHARD_BUNBUN",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your Chocolate Factory speed by +0.25%."
+    },
+    "chop": {
+      "name": "Chop",
+      "rarity": "RARE",
+      "shard": "SHARD_HUMMINGBIRD",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +10% chance to Chop an extra log, on top of the ones you swept."
+    },
+    "cloak_improvement": {
+      "name": "Cloak Improvement",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TORTOISE",
+      "stats": {},
+      "when": "always",
+      "description": "Your David's Cloak gains +1  True Defense."
+    },
+    "cocoon_chance": {
+      "name": "Cocoon Chance",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_PRIMORDIAL",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the chance of The Primordial cocooning Slayer Bosses and Slayer Minibosses by +0.5%."
+    },
+    "cold_resistance": {
+      "name": "Cold Resistance",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_WUMPA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Cold Resistance."
+    },
+    "combat_trap": {
+      "name": "Combat Trap",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_DUSTYBIT",
+      "stats": {},
+      "when": "always",
+      "description": "Combat Shards get caught by Traps +1% faster."
+    },
+    "combo": {
+      "name": "Combo",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SOUL_OF_THE_ALPHA",
+      "stats": {},
+      "when": "always",
+      "description": "Deal +0.1% more  Damage per Grandma Wolf pet combo. (Max 50 combo)"
+    },
+    "compost_speed": {
+      "name": "Compost Speed",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BAYOU_SLUDGE",
+      "stats": {},
+      "when": "always",
+      "description": "Your Composter works +1% faster."
+    },
+    "construct_fortune": {
+      "name": "Construct Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_WIKI_TIKI",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Construct mobs."
+    },
+    "construct_ruler": {
+      "name": "Construct Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SHRIEKY_TIKI",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Construct mobs."
+    },
+    "cookie_eater": {
+      "name": "Cookie Eater",
+      "rarity": "RARE",
+      "shard": "SHARD_BITBUG",
+      "stats": {},
+      "when": "always",
+      "description": "5% of your Booster Cookie Bits are gained up front."
+    },
+    "crimson_essence": {
+      "name": "Essence of Crimson",
+      "rarity": "RARE",
+      "shard": "SHARD_LAVA_LEECH",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Crimson Essence."
+    },
+    "crimson_serendipity": {
+      "name": "Crimson Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_INFERNO_KOI",
+      "stats": {},
+      "when": "always",
+      "description": "Increase the odds of finding a Vanquisher by +2%."
+    },
+    "critter_fortune": {
+      "name": "Critter Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_HEWVER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Critter mobs."
+    },
+    "crop_bug": {
+      "name": "Crop Bug",
+      "rarity": "RARE",
+      "shard": "SHARD_CROPEETLE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Overbloom which increases your chances of dropping RARE CROPS."
+    },
+    "crop_speed": {
+      "name": "Crop Speed",
+      "rarity": "COMMON",
+      "shard": "SHARD_LOCUST",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1 Crop Growth while in The Garden."
+    },
+    "crystal_serendipity": {
+      "name": "Crystal Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_SILENTDEPTH",
+      "stats": {},
+      "when": "always",
+      "description": "Treasure Chests you find in the Crystal Hollows have a +1% chance to double their loot."
+    },
+    "cubic_fortune": {
+      "name": "Cubic Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_HIVETHIEF",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Cubic mobs."
+    },
+    "deadeye": {
+      "name": "Deadeye",
+      "rarity": "RARE",
+      "shard": "SHARD_SKELETOR",
+      "stats": {},
+      "when": "always",
+      "description": "Increases damage from ranged weapons by +2.5%."
+    },
+    "decent_karma": {
+      "name": "Decent Karma",
+      "rarity": "COMMON",
+      "shard": "SHARD_NEWT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Hunting Fortune towards COMMON Attributes."
+    },
+    "deep_diving": {
+      "name": "Deep Diving",
+      "rarity": "RARE",
+      "shard": "SHARD_JOYDIVE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Respiration."
+    },
+    "deep_technique": {
+      "name": "Deep Technique",
+      "rarity": "EPIC",
+      "shard": "SHARD_BAL",
+      "stats": {},
+      "when": "always",
+      "description": "Each block you mine has a +1% chance to grant 1 extra  Pristine for that block."
+    },
+    "devouring_spread": {
+      "name": "Devouring Spread",
+      "rarity": "EPIC",
+      "shard": "SHARD_GEMZIE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.25  Gemstone Spread."
+    },
+    "diamond_frog": {
+      "name": "Diamond Frog",
+      "rarity": "RARE",
+      "shard": "SHARD_SEA_SHINE",
+      "stats": {},
+      "when": "always",
+      "description": "Trophy Frogs are +0.5% more likely to be DIAMOND."
+    },
+    "diurnal_animal": {
+      "name": "Diurnal Animal",
+      "rarity": "COMMON",
+      "shard": "SHARD_GROUNDHOG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Sweep during the day."
+    },
+    "divine_rabbit_luck": {
+      "name": "Divine Rabbit Luck",
+      "rarity": "EPIC",
+      "shard": "SHARD_RABBIT_GODMOTHER",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding DIVINE Rabbits during Hoppity's Hunt by +1%."
+    },
+    "dominance": {
+      "name": "Dominance",
+      "rarity": "EPIC",
+      "shard": "SHARD_THORN",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1.5% more  Damage when at full health."
+    },
+    "double_hook": {
+      "name": "Crimson Hook",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_LORD_JAWBUS",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Double Hook Chance while on Combat Islands."
+    },
+    "dragon_essence": {
+      "name": "Essence of Dragons",
+      "rarity": "RARE",
+      "shard": "SHARD_DRACONIC",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Dragon Essence."
+    },
+    "dragon_shortbow_improvement": {
+      "name": "Dragon Shortbow Improvement",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SEER",
+      "stats": {},
+      "when": "always",
+      "description": "Your Dragon Shortbow gains +2% more  Damage while in The End."
+    },
+    "dwarven_serendipity": {
+      "name": "Dwarven Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_ABYSSAL_LANTERN",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the chance to find Golden and Diamond Goblins by +10%."
+    },
+    "dwarven_training": {
+      "name": "Dwarven Training",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TREASURE_HOARDER",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Heart of the Mountain Exp."
+    },
+    "earth_elemental": {
+      "name": "Earth Elemental",
+      "rarity": "EPIC",
+      "shard": "SHARD_TERRA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Health."
+    },
+    "echo_of_atomized": {
+      "name": "Echo of Atomized",
+      "rarity": "EPIC",
+      "shard": "SHARD_IGUANA",
+      "stats": {},
+      "when": "always",
+      "description": "Your Atomized Attributes are +2% stronger."
+    },
+    "echo_of_boxes": {
+      "name": "Echo of Boxes",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_CUBOA",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Box\" Attributes are +2% stronger."
+    },
+    "echo_of_buckets": {
+      "name": "Echo of Buckets",
+      "rarity": "RARE",
+      "shard": "SHARD_GOLDOLOT",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Bucket\" Attributes are +2% stronger."
+    },
+    "echo_of_echoes": {
+      "name": "Echo of Echoes",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TIAMAT",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Echo\" Attributes are +5% stronger."
+    },
+    "echo_of_elemental": {
+      "name": "Echo of Elemental",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_STARBORN",
+      "stats": {},
+      "when": "always",
+      "description": "Buffs all other shards in the Elemental Family by +2%."
+    },
+    "echo_of_essence": {
+      "name": "Echo of Essence",
+      "rarity": "EPIC",
+      "shard": "SHARD_KOMODO_DRAGON",
+      "stats": {},
+      "when": "always",
+      "description": "Your Essence Attributes are +2% stronger."
+    },
+    "echo_of_hunter": {
+      "name": "Echo of Hunter",
+      "rarity": "EPIC",
+      "shard": "SHARD_SEA_SERPENT",
+      "stats": {},
+      "when": "always",
+      "description": "Your Hunter Attributes are +2% stronger."
+    },
+    "echo_of_resistance": {
+      "name": "Echo of Resistance",
+      "rarity": "EPIC",
+      "shard": "SHARD_ALLIGATOR",
+      "stats": {},
+      "when": "always",
+      "description": "Your Resistance Attributes are +2% stronger."
+    },
+    "echo_of_ruler": {
+      "name": "Echo of Ruler",
+      "rarity": "EPIC",
+      "shard": "SHARD_CAIMAN",
+      "stats": {},
+      "when": "always",
+      "description": "Your Ruler Attributes are +2% stronger."
+    },
+    "echo_of_sharpening": {
+      "name": "Echo of Sharpening",
+      "rarity": "RARE",
+      "shard": "SHARD_GECKO",
+      "stats": {},
+      "when": "always",
+      "description": "Your Sharpening Attributes are +2% stronger."
+    },
+    "echo_of_tracking": {
+      "name": "Echo of Tracking",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_DOOMSPIRAL",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Tracker\" Attributes are +2% stronger."
+    },
+    "echo_of_wisdom": {
+      "name": "Echo of Wisdom",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_WYVERN",
+      "stats": {},
+      "when": "always",
+      "description": "Your Wisdom Attributes are +2% stronger."
+    },
+    "eelastic": {
+      "name": "Eelastic",
+      "rarity": "RARE",
+      "shard": "SHARD_EEL",
+      "stats": {},
+      "when": "always",
+      "description": "Increase Pull by +1 when using your Fishing Nets."
+    },
+    "egg_finder": {
+      "name": "Egg Finder",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_RABBIT_GODFATHER",
+      "stats": {},
+      "when": "always",
+      "description": "Finds a Hitman Egg every 750s during Hoppity's Hunt."
+    },
+    "elite": {
+      "name": "Elite",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_POWER_DRAGON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against bosses and mini-bosses."
+    },
+    "elusive_fortune": {
+      "name": "Elusive Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEYHO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Elusive mobs."
+    },
+    "elusive_ruler": {
+      "name": "Elusive Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_QUEEN_ANT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Elusive mobs."
+    },
+    "enchanted_farmer": {
+      "name": "Enchanted Farmer",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MOSQUITO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.001% chance to find an Enchanted Crop while Farming."
+    },
+    "ender": {
+      "name": "Ender Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BRUISER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Ender mobs."
+    },
+    "ender_resistance": {
+      "name": "Ender Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_ZEALOT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Ender mobs."
+    },
+    "essence_of_fossils": {
+      "name": "Essence of Fossils",
+      "rarity": "RARE",
+      "shard": "SHARD_TROODON",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Fossil Essence."
+    },
+    "excellent_karma": {
+      "name": "Excellent Karma",
+      "rarity": "EPIC",
+      "shard": "SHARD_LEVIATHAN",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Hunting Fortune towards EPIC Attributes."
+    },
+    "experience": {
+      "name": "Experience",
+      "rarity": "COMMON",
+      "shard": "SHARD_LAPIS_ZOMBIE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10% more experience orbs from killing mobs."
+    },
+    "extreme_pressure": {
+      "name": "Extreme Pressure",
+      "rarity": "RARE",
+      "shard": "SHARD_LUMISQUID",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Pressure Resistance."
+    },
+    "faker": {
+      "name": "Faker",
+      "rarity": "EPIC",
+      "shard": "SHARD_MIMIC",
+      "stats": {},
+      "when": "always",
+      "description": "Dungeon Blessings are +1% stronger on you."
+    },
+    "fancy_visit": {
+      "name": "Fancy Visit",
+      "rarity": "RARE",
+      "shard": "SHARD_INVISIBUG",
+      "stats": {},
+      "when": "always",
+      "description": "RARE and above Garden Visitors have a +1% higher chance to arrive."
+    },
+    "fiesta_fortune": {
+      "name": "Fiesta Fortune",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_PACKRAT_SKULL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Gemstone Fortune while Mayor Cole's Mining Fiesta perk is active."
+    },
+    "fig_collector": {
+      "name": "Fig Collector",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SPARROW",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Fig Fortune for every digit in your Fig Log collection. (Max 10M collection)"
+    },
+    "fig_sharpening": {
+      "name": "Fig Sharpening",
+      "rarity": "COMMON",
+      "shard": "SHARD_CROW",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Sweep towards Fig Trees."
+    },
+    "filter_upgrade": {
+      "name": "Filter Upgrade",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MITE",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the effects of your Atmospheric Filter by +2%."
+    },
+    "first_sweep": {
+      "name": "First Sweep",
+      "rarity": "RARE",
+      "shard": "SHARD_TORRID",
+      "stats": {},
+      "when": "always",
+      "description": "Your first  Sweep on each Tree is +1% more effective."
+    },
+    "fisherman": {
+      "name": "Fisherman",
+      "rarity": "COMMON",
+      "shard": "SHARD_NIGHT_SQUID",
+      "stats": {},
+      "when": "always",
+      "description": "Has a +1% chance not to consume any bait."
+    },
+    "fishers_fortune": {
+      "name": "Fisher's Fortune",
+      "rarity": "EPIC",
+      "shard": "SHARD_GIANT_ISOPOD",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find while on Fishing Islands."
+    },
+    "fishing_experience": {
+      "name": "Sea Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_SEA_EMPEROR",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Fishing Wisdom."
+    },
+    "fishing_speed": {
+      "name": "Fishing Speed",
+      "rarity": "EPIC",
+      "shard": "SHARD_WATER_HYDRA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Fishing Speed."
+    },
+    "flexible_fisher": {
+      "name": "Flexible Fisher",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_OSEDAX",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of catching Flexbones by +2.5% while in the Tomb Floodway."
+    },
+    "floor_fortune": {
+      "name": "Floor Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_ANTEATER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.1% chance to gain double loot from Floor Drops."
+    },
+    "flora": {
+      "name": "Unique Bonus",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_FLORA",
+      "stats": {},
+      "when": "always",
+      "description": "Counts as +1 towards the Unique Crop Bonus in your Greenhouse."
+    },
+    "flying_fortune": {
+      "name": "Flying Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_PARAKEET",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Airborne mobs."
+    },
+    "fog_elemental": {
+      "name": "Fog Elemental",
+      "rarity": "COMMON",
+      "shard": "SHARD_MIST",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Intelligence."
+    },
+    "foragers_fortune": {
+      "name": "Forager's Fortune",
+      "rarity": "EPIC",
+      "shard": "SHARD_SILKBREEZE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find while on Foraging Islands."
+    },
+    "foraging_frog": {
+      "name": "Foraging Frog",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TREEFROG",
+      "stats": {},
+      "when": "always",
+      "description": "Your Frog Pet gains +1  Foraging Fortune."
+    },
+    "foraging_speed": {
+      "name": "Foraging Speed",
+      "rarity": "COMMON",
+      "shard": "SHARD_FOXTROT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Speed while on Foraging Islands."
+    },
+    "foraging_tracker": {
+      "name": "Foraging Tracker",
+      "rarity": "RARE",
+      "shard": "SHARD_FLUFFLING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking while on Foraging Islands."
+    },
+    "foraging_wisdom": {
+      "name": "Foraging Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_PANDARAI",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Foraging Wisdom."
+    },
+    "forest_elemental": {
+      "name": "Forest Elemental",
+      "rarity": "RARE",
+      "shard": "SHARD_SYLVAN",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Health."
+    },
+    "forest_essence": {
+      "name": "Essence of the Forest",
+      "rarity": "RARE",
+      "shard": "SHARD_DREADWING",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Forest Essence."
+    },
+    "forest_felling": {
+      "name": "Helix Timber",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_WOODPECKER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.1  Timber on Helix Trees."
+    },
+    "forest_fishing": {
+      "name": "Forest Fishing",
+      "rarity": "COMMON",
+      "shard": "SHARD_VERDANT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Fishing Speed while on Foraging Islands."
+    },
+    "forest_serendipity": {
+      "name": "Forest Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_PUCK",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.1% chance for Tree Gifts to contain double loot."
+    },
+    "forest_strength": {
+      "name": "Forest Strength",
+      "rarity": "COMMON",
+      "shard": "SHARD_AZURE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Strength while on Foraging Islands."
+    },
+    "forest_trap": {
+      "name": "Forest Trap",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MOSSYBIT",
+      "stats": {},
+      "when": "always",
+      "description": "Forest Shards get caught by Traps +1% faster."
+    },
+    "fortitude": {
+      "name": "Unlimited Fortitude",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_ENDSTONE_PROTECTOR",
+      "stats": {},
+      "when": "always",
+      "description": "Your  Defense is increased by +0.2%."
+    },
+    "fortunate_farmer": {
+      "name": "Fortunate Farmer",
+      "rarity": "COMMON",
+      "shard": "SHARD_FLY",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2.5  Farming Fortune."
+    },
+    "fortunate_miner": {
+      "name": "Fortunate Miner",
+      "rarity": "COMMON",
+      "shard": "SHARD_FLITTER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2.5  Mining Fortune."
+    },
+    "freezing_spread": {
+      "name": "Freezing Spread",
+      "rarity": "EPIC",
+      "shard": "SHARD_LITTLEFOOT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Gemstone Spread for every +29  Cold Resistance you have while in the Glacite Mineshafts."
+    },
+    "frog_legs": {
+      "name": "Frog Legs",
+      "rarity": "RARE",
+      "shard": "SHARD_TOAD",
+      "stats": {},
+      "when": "always",
+      "description": "Frogs have a +10% chance to jump 1 less time."
+    },
+    "frost_elemental": {
+      "name": "Frost Elemental",
+      "rarity": "EPIC",
+      "shard": "SHARD_CRYO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Intelligence."
+    },
+    "frozen_fortune": {
+      "name": "Frozen Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_BILLYGOAT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Frozen mobs."
+    },
+    "frozen_resistance": {
+      "name": "Frozen Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_STRONGARM",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Frozen mobs."
+    },
+    "frozen_ruler": {
+      "name": "Frozen Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_POLARIS",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Frozen mobs."
+    },
+    "fungy_luck": {
+      "name": "Fungy Luck",
+      "rarity": "RARE",
+      "shard": "SHARD_FUNGLOOM",
+      "stats": {},
+      "when": "always",
+      "description": "Gain a +10% chance to gain an additional Chisel charge upon starting the Fossil Excavator."
+    },
+    "galatea_training": {
+      "name": "Galatea Training",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_EMBER",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Heart of the Forest Exp."
+    },
+    "garden_wisdom": {
+      "name": "Garden Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_DRAGONFLY",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Farming Wisdom."
+    },
+    "ghastly_distraction": {
+      "name": "Ghastly Distraction",
+      "rarity": "EPIC",
+      "shard": "SHARD_DIVE_GHAST",
+      "stats": {},
+      "when": "always",
+      "description": "Pacifies enemies for +1s after mining Opal Gemstones in the Smoldering Tomb. Does not work on Slayer Bosses, Slayer Minibosses. Attacking an enemy ends effect early."
+    },
+    "glossy_fortune": {
+      "name": "Glossy Fortune",
+      "rarity": "EPIC",
+      "shard": "SHARD_SCATHA",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding Glossy Gemstones during Mining Fiestas by +1%. Effects are doubled if you have a Fiesta Flask active!"
+    },
+    "gold_bait": {
+      "name": "Gold Bait",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_GOLDFIN",
+      "stats": {},
+      "when": "always",
+      "description": "The cooldown of Golden Fish is reduced by +30s."
+    },
+    "gold_box": {
+      "name": "Gold Box",
+      "rarity": "COMMON",
+      "shard": "SHARD_HIDEONSUN",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Ore Fortune."
+    },
+    "golden_frog": {
+      "name": "Golden Frog",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_FLIP_FLOPPER",
+      "stats": {},
+      "when": "always",
+      "description": "Trophy Frogs are +0.5% more likely to be GOLD."
+    },
+    "good_karma": {
+      "name": "Good Karma",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SALAMANDER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Hunting Fortune towards UNCOMMON Attributes."
+    },
+    "great_karma": {
+      "name": "Great Karma",
+      "rarity": "RARE",
+      "shard": "SHARD_LIZARD_KING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Hunting Fortune towards RARE Attributes."
+    },
+    "great_treasure": {
+      "name": "Great Treasure",
+      "rarity": "RARE",
+      "shard": "SHARD_MANTIS_SHRIMP",
+      "stats": {},
+      "when": "always",
+      "description": "Treasure catches are +1% more likely to be GREAT."
+    },
+    "greedy_goblin": {
+      "name": "Greedy Goblin",
+      "rarity": "RARE",
+      "shard": "SHARD_GIMMIEGOLD",
+      "stats": {},
+      "when": "always",
+      "description": "Your Goblin Pet gains +1  Ore Fortune."
+    },
+    "greenhouse_speed": {
+      "name": "Greenhouse Speed",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TIMESTALK_CLONE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.1% Growth Speed in your Greenhouse."
+    },
+    "groovy_radar": {
+      "name": "Groovy Radar",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_COCOALEECH",
+      "stats": {},
+      "when": "always",
+      "description": " Pests have a +2.5% chance to drop a second Vinyl."
+    },
+    "happy_box": {
+      "name": "Happy Box",
+      "rarity": "COMMON",
+      "shard": "SHARD_HIDEONGIFT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2% chance to obtain an extra Winter Gift when finding one."
+    },
+    "helix_collector": {
+      "name": "Helix Collector",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HAWK",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Helix Fortune for every digit in your Helix Log collection. (Max 10M collection)"
+    },
+    "helix_sharpening": {
+      "name": "Helix Sharpening",
+      "rarity": "RARE",
+      "shard": "SHARD_VULTURE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +15  Sweep towards Helix Trees."
+    },
+    "hitman_cooldown": {
+      "name": "Hitman Cooldown",
+      "rarity": "COMMON",
+      "shard": "SHARD_RABBIT_MAFIOSO",
+      "stats": {},
+      "when": "always",
+      "description": "The cooldown of the Rabbit Hitman is reduced by +2.5%."
+    },
+    "honey_haul": {
+      "name": "Honey Haul",
+      "rarity": "COMMON",
+      "shard": "SHARD_HONEYBUZZ",
+      "stats": {},
+      "when": "always",
+      "description": "Honeyhives have a +2.5% chance to contain double the Honeycomb."
+    },
+    "honey_luck": {
+      "name": "Honey Luck",
+      "rarity": "COMMON",
+      "shard": "SHARD_POLLENDART",
+      "stats": {},
+      "when": "always",
+      "description": "Trees lathered with Honeycomb have a +5% chance to attract a second mob."
+    },
+    "honey_refill": {
+      "name": "Honey Refill",
+      "rarity": "EPIC",
+      "shard": "SHARD_QUEEN_BEE",
+      "stats": {},
+      "when": "always",
+      "description": "Honeyhives have a +0.5% chance to refill instantly."
+    },
+    "honey_serendipity": {
+      "name": "Honey Serendipity",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HONEY_BADGER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.5% chance to instantly attract a mob when lathering a Tree with Honeycomb."
+    },
+    "honey_speed": {
+      "name": "Honey Speed",
+      "rarity": "COMMON",
+      "shard": "SHARD_HONEYHOG",
+      "stats": {},
+      "when": "always",
+      "description": "Trees lathered with Honeycomb attract mobs +1% faster."
+    },
+    "humanoid_ruler": {
+      "name": "Undead Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_DROWNED",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Undead mobs."
+    },
+    "humanoid_ruler_new": {
+      "name": "Humanoid Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_WETWING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Humanoid mobs."
+    },
+    "hunt_wisdom": {
+      "name": "Hunt Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_LEATHERBACK",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Hunting Wisdom."
+    },
+    "hunter": {
+      "name": "Creature Fisher",
+      "rarity": "COMMON",
+      "shard": "SHARD_SEA_ARCHER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Sea Creature Chance."
+    },
+    "hunter_karma": {
+      "name": "Hunter's Karma",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_MEGALITH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Hunting Fortune."
+    },
+    "hunters_fangs": {
+      "name": "Hunter's Fang",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_VIPER",
+      "stats": {},
+      "when": "always",
+      "description": "Your Hunting Axes gain +1% more stats from the weapon they hold."
+    },
+    "hunters_grasp": {
+      "name": "Hunter's Grasp",
+      "rarity": "RARE",
+      "shard": "SHARD_KING_COBRA",
+      "stats": {},
+      "when": "always",
+      "description": "Your Black Holes gain +1%  Hunting Fortune."
+    },
+    "hunters_pressure": {
+      "name": "Hunter's Pressure",
+      "rarity": "RARE",
+      "shard": "SHARD_PYTHON",
+      "stats": {},
+      "when": "always",
+      "description": "Your Black Holes capture creatures +5% faster."
+    },
+    "hunters_suppress": {
+      "name": "Hunter's Suppress",
+      "rarity": "EPIC",
+      "shard": "SHARD_BASILISK",
+      "stats": {},
+      "when": "always",
+      "description": "Lassos deplete Stamina +2% faster."
+    },
+    "ice_essence": {
+      "name": "Essence of Ice",
+      "rarity": "RARE",
+      "shard": "SHARD_GLACITE_WALKER",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Ice Essence."
+    },
+    "ignition": {
+      "name": "Ignition",
+      "rarity": "RARE",
+      "shard": "SHARD_MATCHO",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the duration of fire damage that you inflict on enemies by +30%."
+    },
+    "infection": {
+      "name": "Infection",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MAGMA_SLUG",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the chance of catching corrupted Sea Creatures by +0.2%."
+    },
+    "infiltration": {
+      "name": "Infiltration",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TERMITE",
+      "stats": {
+        "FARMING_FORTUNE": 3
+      },
+      "when": "pest_on_plot",
+      "description": "Grants +3  Farming Fortune if your Garden Plot currently has a  Pest in it."
+    },
+    "insect_power": {
+      "name": "Pest Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_PRAYING_MANTIS",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Pest mobs."
+    },
+    "kat_favorite": {
+      "name": "Kat's Favorite",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_KIWI",
+      "stats": {},
+      "when": "always",
+      "description": "Kat takes +1% less time to upgrade a Pet."
+    },
+    "king_of_greed": {
+      "name": "King of Greed",
+      "rarity": "EPIC",
+      "shard": "SHARD_KING_MINOS",
+      "stats": {},
+      "when": "always",
+      "description": "Increases Coin gain from Griffin Burrows by +2.5%."
+    },
+    "kuudra_box": {
+      "name": "Kuudra's Box",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEONDRA",
+      "stats": {},
+      "when": "always",
+      "description": "Gives +5% chance to have an extra Kuudra Teeth in the Paid Reward Chest."
+    },
+    "lake_fishing": {
+      "name": "Lake Fishing",
+      "rarity": "COMMON",
+      "shard": "SHARD_TEPID",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Fishing Speed while on Fishing Islands."
+    },
+    "lathering_greed": {
+      "name": "Lathering Greed",
+      "rarity": "EPIC",
+      "shard": "SHARD_BEEHEEMOTH",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +10% more Honeycomb from hunting mobs spawned from Trees lathered with Honeycomb."
+    },
+    "legendary_rabbit_luck": {
+      "name": "Legendary Rabbit Luck",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_RABBIT_CAT",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding LEGENDARY Rabbits during Hoppity's Hunt by +1%."
+    },
+    "life_recovery": {
+      "name": "Life Recovery",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SYCOPHANT",
+      "stats": {},
+      "when": "always",
+      "description": "Heals for +0.1% of your max health each time you kill a mob. Cooldown: 0.5s"
+    },
+    "life_regeneration": {
+      "name": "Help From Above",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_SHINYFISH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1.25  Health Regen."
+    },
+    "lifeline": {
+      "name": "Lifeline",
+      "rarity": "RARE",
+      "shard": "SHARD_KADA_KNIGHT",
+      "stats": {},
+      "when": "always",
+      "description": "When under 20% maximum HP, your  Damage and  Defense increase by +2.5%."
+    },
+    "light_elemental": {
+      "name": "Light Elemental",
+      "rarity": "COMMON",
+      "shard": "SHARD_FLASH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Strength."
+    },
+    "lightning_elemental": {
+      "name": "Lightning Elemental",
+      "rarity": "RARE",
+      "shard": "SHARD_BOLT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Strength."
+    },
+    "lily_puncher": {
+      "name": "Lily Puncher",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TEWTIL",
+      "stats": {},
+      "when": "always",
+      "description": "Punching Exploding Lily Pads applies +5% more force."
+    },
+    "lily_tracker": {
+      "name": "Lily Tracker",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_LOTUM",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Tracking on Exploding Lily Pads."
+    },
+    "loch_hook": {
+      "name": "Loch Hook",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_NESSIE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Double Hook Chance while on Foraging Islands."
+    },
+    "lost_and_found": {
+      "name": "Lost and Found",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SALMON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.1% chance to find a Wet Book when fishing a Treasure."
+    },
+    "lotus_trophy": {
+      "name": "Lotus Trophy",
+      "rarity": "COMMON",
+      "shard": "SHARD_LOTUS_FISH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Trophy Chance while in the Lotus Atoll."
+    },
+    "lucky_rod": {
+      "name": "Lucky Rod",
+      "rarity": "EPIC",
+      "shard": "SHARD_MORAY_EEL",
+      "stats": {},
+      "when": "always",
+      "description": "Fish Treasure Shards are +1% easier to find."
+    },
+    "lunar_power": {
+      "name": "Lunar Power",
+      "rarity": "EPIC",
+      "shard": "SHARD_LUNAR_MOTH",
+      "stats": {
+        "FARMING_FORTUNE": 5
+      },
+      "when": "night",
+      "description": "Grants +5  Farming Fortune during the night."
+    },
+    "magic_find": {
+      "name": "Magic Find",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_CINDER_BAT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find."
+    },
+    "magmatic_ruler": {
+      "name": "Magmatic Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_STRIDER_SURFER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Magmatic mobs."
+    },
+    "mana_regeneration": {
+      "name": "Mana Regeneration",
+      "rarity": "EPIC",
+      "shard": "SHARD_XYZ",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your Mana regeneration by +1%."
+    },
+    "mana_steal": {
+      "name": "Mana Steal",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_RAIN_SLIME",
+      "stats": {},
+      "when": "always",
+      "description": "Regain +0.5 Mana every time you hit a monster. Cooldown: 0.5s"
+    },
+    "mangrove_collector": {
+      "name": "Mangrove Collector",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SEAGULL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Mangrove Fortune for every digit in your Mangrove Log collection. (Max 10M collection)"
+    },
+    "mangrove_sharpening": {
+      "name": "Mangrove Sharpening",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HERON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10  Sweep towards Mangrove Trees."
+    },
+    "matriarch_cubs": {
+      "name": "Matriarch Cubs",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_HELLWISP",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2% chance to get a second Heavy Pearl."
+    },
+    "maximal_torment": {
+      "name": "Unlimited Torment",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TAURUS",
+      "stats": {},
+      "when": "always",
+      "description": "Your  Intelligence is increased by +0.1%."
+    },
+    "mending": {
+      "name": "Vitality",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_KRAKEN",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Vitality."
+    },
+    "midas_touch": {
+      "name": "Midas Touch",
+      "rarity": "COMMON",
+      "shard": "SHARD_GOLDEN_GHOUL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1 Coin per kill."
+    },
+    "miracle_chance": {
+      "name": "Miracle Chance",
+      "rarity": "LEGENDARY",
+      "shard": "",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding Dyes by +0.1%."
+    },
+    "mite_spawner": {
+      "name": "Mite Spawner",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HONEYMITE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2.5% chance to spawn an additional Nest Endermite when mining Ender Nodes."
+    },
+    "moonglade_mastery": {
+      "name": "Moonglade Mastery",
+      "rarity": "COMMON",
+      "shard": "SHARD_PHANFLARE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10  Fig Fortune and +10  Mangrove Fortune."
+    },
+    "moonglade_serendipity": {
+      "name": "Moonglade Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_PIRANHA",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the odds of finding rare items in Tree Gifts at Moonglade Marsh by +2%."
+    },
+    "mossy_box": {
+      "name": "Mossy Box",
+      "rarity": "COMMON",
+      "shard": "SHARD_HIDEONLEAF",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Block Fortune."
+    },
+    "mountain_climber": {
+      "name": "Mountain Climber",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TROGLOBYTE",
+      "stats": {},
+      "when": "always",
+      "description": "Commissions grant +1% more HOTM Exp."
+    },
+    "mutation_serendipity": {
+      "name": "Mutation Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_ZOMBUDDY",
+      "stats": {},
+      "when": "always",
+      "description": "Mutations have a +0.1% chance to instantly re-mutate at their first growth phase when harvested."
+    },
+    "mythic_rabbit_luck": {
+      "name": "Mythic Rabbit Luck",
+      "rarity": "RARE",
+      "shard": "SHARD_RABBIT_NEIGHBOR",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding MYTHIC Rabbits during Hoppity's Hunt by +1%."
+    },
+    "mythological_fortune": {
+      "name": "Mythological Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_MINOTAUR",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find against  Mythological mobs."
+    },
+    "mythological_resistance": {
+      "name": "Mythological Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_CRETAN_BULL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against ✿ Mythological mobs."
+    },
+    "mythological_ruler": {
+      "name": "Mythological Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MINOS_HUNTER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Mythological mobs."
+    },
+    "nature_elemental": {
+      "name": "Nature Elemental",
+      "rarity": "COMMON",
+      "shard": "SHARD_GROVE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Health."
+    },
+    "nocturnal_animal": {
+      "name": "Nocturnal Animal",
+      "rarity": "COMMON",
+      "shard": "SHARD_PHANPYRE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Sweep during the night."
+    },
+    "outstanding_fisher": {
+      "name": "Outstanding Fisher",
+      "rarity": "EPIC",
+      "shard": "SHARD_BLUE_CRAB",
+      "stats": {},
+      "when": "always",
+      "description": "Treasure catches are +1% more likely to be OUTSTANDING."
+    },
+    "owl_friend": {
+      "name": "Owl Friend",
+      "rarity": "COMMON",
+      "shard": "SHARD_BOREAL_OWL",
+      "stats": {},
+      "when": "always",
+      "description": "Your pets gain +2% more Pet EXP from Fann."
+    },
+    "payback": {
+      "name": "Payback",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_SPIKE",
+      "stats": {},
+      "when": "always",
+      "description": "When hit, your next hit deals +2% damage"
+    },
+    "pest_cooldown": {
+      "name": "Pest Cooldown",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MOTH",
+      "stats": {},
+      "when": "always",
+      "description": "Reduces the spawn cooldown of  Pests by 0.5s."
+    },
+    "pest_fortune": {
+      "name": "Pest Fortune",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_CRICKET",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Farming Fortune on  Pests."
+    },
+    "pest_luck": {
+      "name": "Pest Luck",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_PEST",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Overbloom on  Pests."
+    },
+    "pet_wisdom": {
+      "name": "Pet Wisdom",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_CONDOR",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Taming Wisdom."
+    },
+    "pickaxe_cooldown": {
+      "name": "Pickaxe Cooldown",
+      "rarity": "EPIC",
+      "shard": "SHARD_ABYSSAL_MINER",
+      "stats": {},
+      "when": "always",
+      "description": "Reduces the cooldown of your Pickaxe Ability by +1%."
+    },
+    "pity": {
+      "name": "Pity",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_DAEMON",
+      "stats": {},
+      "when": "always",
+      "description": "Your RNG Meter fills +1% faster."
+    },
+    "pretty_clothes": {
+      "name": "Visitor Copper",
+      "rarity": "RARE",
+      "shard": "SHARD_LADYBUG",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Copper from Garden Visitors."
+    },
+    "pure_reptile": {
+      "name": "Pure Reptile",
+      "rarity": "RARE",
+      "shard": "SHARD_CROCODILE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2% chance to double shards from a Reptile Fusion."
+    },
+    "quartz_speed": {
+      "name": "Quartz Speed",
+      "rarity": "RARE",
+      "shard": "SHARD_QUARTZFANG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10  Mining Speed while any Weather is active."
+    },
+    "queen_tracker": {
+      "name": "Queen Tracker",
+      "rarity": "COMMON",
+      "shard": "SHARD_ANT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking towards Queen Ants."
+    },
+    "queenly_echo": {
+      "name": "Queenly Echo",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_QUEEN_SNAKE",
+      "stats": {},
+      "when": "always",
+      "description": "Your \"Visitor\" Attributes are +5% stronger."
+    },
+    "rabbit_crew": {
+      "name": "Rabbit Crew",
+      "rarity": "RARE",
+      "shard": "SHARD_CARROT_KING",
+      "stats": {},
+      "when": "always",
+      "description": "Your Chocolate Factory gains +5 more Chocolate per second."
+    },
+    "rabbit_youth": {
+      "name": "Rabbit Youth",
+      "rarity": "COMMON",
+      "shard": "SHARD_CHOCOBUN",
+      "stats": {},
+      "when": "always",
+      "description": "Rabbit Bro, Cousin, and Sis can have +1 extra levels."
+    },
+    "rare_bird": {
+      "name": "Tracking",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_DODO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking."
+    },
+    "reborn": {
+      "name": "Reborn",
+      "rarity": "EPIC",
+      "shard": "SHARD_PRINCE",
+      "stats": {},
+      "when": "always",
+      "description": "Killing a Prince has a +10% chance to add 1 Bonus Score to your Dungeon Run. Limit of +1 Score per run"
+    },
+    "refined_luck": {
+      "name": "Refined Luck",
+      "rarity": "RARE",
+      "shard": "SHARD_STONEWORM",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding Refined Minerals during Mining Fiestas by +1%. Effects are doubled if you have a Fiesta Flask active!"
+    },
+    "rekindle": {
+      "name": "Rekindle",
+      "rarity": "RARE",
+      "shard": "SHARD_MURKBAT",
+      "stats": {},
+      "when": "always",
+      "description": "Killing a Bat has a +10% chance to add 1 Bonus Score to your Dungeon Run. Limit of +1 Score per run"
+    },
+    "reptiloid": {
+      "name": "Reptiloid",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_CHAMELEON",
+      "stats": {},
+      "when": "always",
+      "description": "Fusing a Chameleon with a Shard grants the next 3 Shards from that Shard's ID line as a result."
+    },
+    "rotten_pickaxe": {
+      "name": "Rotten Pickaxe",
+      "rarity": "COMMON",
+      "shard": "SHARD_MINER_ZOMBIE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3  Mining Speed."
+    },
+    "royal_riches": {
+      "name": "Royal Riches",
+      "rarity": "EPIC",
+      "shard": "SHARD_NILBOG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +5  Mining Speed and +2.5  Ore Fortune while in the Mines of Divan."
+    },
+    "sack_size": {
+      "name": "Sack Size",
+      "rarity": "EPIC",
+      "shard": "SHARD_HIDEONSACK",
+      "stats": {},
+      "when": "always",
+      "description": "Your sacks can hold +1% more items."
+    },
+    "scrap_chance": {
+      "name": "Scrap Chance",
+      "rarity": "RARE",
+      "shard": "SHARD_SCRAPPY",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of finding a Suspicious Scrap while mining in the Glacite Mineshafts by +1%."
+    },
+    "shadow_elemental": {
+      "name": "Shadow Elemental",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TENEBRIS",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Health."
+    },
+    "shell": {
+      "name": "Shell",
+      "rarity": "EPIC",
+      "shard": "SHARD_SHELLWISE",
+      "stats": {},
+      "when": "always",
+      "description": "Gain a +10% chance to negate knockback."
+    },
+    "skeletal_resistance": {
+      "name": "Skeletal Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_HAGGARD",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Skeletal mobs."
+    },
+    "skeletal_ruler": {
+      "name": "Skeletal Ruler",
+      "rarity": "COMMON",
+      "shard": "SHARD_CHILL",
+      "stats": {},
+      "when": "always",
+      "description": "Increase damage to  Skeletal mobs by +3%."
+    },
+    "sky_high": {
+      "name": "Sky High",
+      "rarity": "EPIC",
+      "shard": "SHARD_MURDERWING",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the distance you can fall before taking fall damage by +0.5 blocks."
+    },
+    "slayer_discount": {
+      "name": "Slayer Discount",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_PARAGON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.5% discount on starting Slayer Quests."
+    },
+    "slayer_progress": {
+      "name": "Slayer Progress",
+      "rarity": "EPIC",
+      "shard": "SHARD_WOLVERINE",
+      "stats": {},
+      "when": "always",
+      "description": "Slayer Quests start +1% complete."
+    },
+    "sleepy_spread": {
+      "name": "Sleepy Spread",
+      "rarity": "RARE",
+      "shard": "SHARD_SNOOZLE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Mining Spread."
+    },
+    "snow_elemental": {
+      "name": "Snow Elemental",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_BLIZZARD",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Intelligence."
+    },
+    "social_wisdom": {
+      "name": "Social Wisdom",
+      "rarity": "EPIC",
+      "shard": "SHARD_MOUNTAIN_GOAT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5 ☯ Social Wisdom."
+    },
+    "solar_power": {
+      "name": "Solar Power",
+      "rarity": "EPIC",
+      "shard": "SHARD_FIREFLY",
+      "stats": {
+        "FARMING_FORTUNE": 5
+      },
+      "when": "day",
+      "description": "Grants +5  Farming Fortune during the day."
+    },
+    "soul_snatcher": {
+      "name": "Soul Snatcher",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SOLSNATCHER",
+      "stats": {},
+      "when": "always",
+      "description": "Mobs are +1% more likely to drop their soul when killed."
+    },
+    "special_upgrades": {
+      "name": "Special Upgrades",
+      "rarity": "EPIC",
+      "shard": "SHARD_SPECIAL_ZEALOT",
+      "stats": {},
+      "when": "always",
+      "description": "Summoning Eyes you drop have a +0.5% chance to be recombobulated. Placing recombobulated Summoning Eyes increases your chance of spawning a Superior Dragon."
+    },
+    "speed": {
+      "name": "Speed",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_OBSIDIAN_DEFENDER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Speed."
+    },
+    "spider_essence": {
+      "name": "Essence of Arthropods",
+      "rarity": "RARE",
+      "shard": "SHARD_ARACHNE",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Spider Essence."
+    },
+    "spirit_axe": {
+      "name": "Woodland Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_ENT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Woodland mobs."
+    },
+    "splendor": {
+      "name": "Splendor",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_MACAW",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +2.5% chance to get a bonus Rainbow Feather when hunting a SPARKLING  Critter in the Critter Safari."
+    },
+    "sprayonator_serendipity": {
+      "name": "Sprayonator Serendipity",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_RAT",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +1% chance for  Pests to drop an extra Sprayonator Material."
+    },
+    "star_bait": {
+      "name": "Star Bait",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_MOLTENFISH",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.1% chance to fish a Shinyfish."
+    },
+    "starborn": {
+      "name": "Starborn",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_SUN_FISH",
+      "stats": {},
+      "when": "always",
+      "description": "The effect of Starborn Temples is +1% stronger on you."
+    },
+    "starlyn_training": {
+      "name": "Starlyn Training",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SOLAR",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +0.5% more points in Starlyn Contests."
+    },
+    "stone_elemental": {
+      "name": "Stone Elemental",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_QUAKE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Strength."
+    },
+    "storm_elemental": {
+      "name": "Storm Elemental",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_TEMPEST",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Strength."
+    },
+    "strong_arms": {
+      "name": "Strong Arms",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BAMBULEAF",
+      "stats": {},
+      "when": "always",
+      "description": "Your Axe gains +3  Sweep on throws."
+    },
+    "strong_legs": {
+      "name": "Strong Legs",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_MOCHIBEAR",
+      "stats": {},
+      "when": "always",
+      "description": "Your Axe gains +3  Sweep on melee."
+    },
+    "subterranean_fortune": {
+      "name": "Subterranean Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_CHUCKWALLA",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Subterranean mobs."
+    },
+    "subterranean_resistance": {
+      "name": "Subterranean Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_SHYWORM",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Subterranean mobs."
+    },
+    "subterranean_ruler": {
+      "name": "Subterranean Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_DRIFTLING",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Subterranean mobs."
+    },
+    "thunder_speed": {
+      "name": "Thunder Speed",
+      "rarity": "RARE",
+      "shard": "SHARD_THUNDER",
+      "stats": {},
+      "when": "always",
+      "description": "Your Thunder, Storm, and Hurricane Bottles fill +1% faster."
+    },
+    "ticket_discount": {
+      "name": "Ticket Discount",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_JUNE_BUG",
+      "stats": {},
+      "when": "always",
+      "description": "Upgrading Safari Tickets at the Safari Manager costs +1% less Forest Essence."
+    },
+    "tiki_tracker": {
+      "name": "Tiki Tracker",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SNEAKY_TIKI",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking towards Wiki Tiki."
+    },
+    "titanoboa_tracker": {
+      "name": "Titanoboa Tracker",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_WATER_SNAKE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking towards Titanoboa."
+    },
+    "torrent_elemental": {
+      "name": "Torrent Elemental",
+      "rarity": "RARE",
+      "shard": "SHARD_CASCADE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Intelligence."
+    },
+    "torrhus_diver": {
+      "name": "Torrhus Diver",
+      "rarity": "COMMON",
+      "shard": "SHARD_TIMIL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Pressure Resistance while on Torrhus Canyon."
+    },
+    "torrhus_mastery": {
+      "name": "Torrhus Mastery",
+      "rarity": "COMMON",
+      "shard": "SHARD_FIREFOX",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +10  Helix Fortune."
+    },
+    "torrhus_serendipity": {
+      "name": "Torrhus Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_STINGRAY",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the odds of finding rare items in Tree Gifts at Torrhus Canyon by +2%."
+    },
+    "tough_claws": {
+      "name": "Tough Claws",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_GRIZZLY_BEAR",
+      "stats": {},
+      "when": "always",
+      "description": "Whenever you cut a Tree with an Axe, reduce its Toughness by +0.1."
+    },
+    "treasure_fisher": {
+      "name": "Treasure Fisher",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_GHOST_CRAB",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.1  Treasure Chance."
+    },
+    "tree_lurker": {
+      "name": "Tree Lurker",
+      "rarity": "COMMON",
+      "shard": "SHARD_HARPY",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the odds of finding monsters from Tree Gifts by +5%."
+    },
+    "trophy_hunter": {
+      "name": "Trophy Hunter",
+      "rarity": "EPIC",
+      "shard": "SHARD_FIRE_EEL",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Trophy Chance."
+    },
+    "tuning_box": {
+      "name": "Tuning Box",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_HIDEONBOX",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1 Tuning Points."
+    },
+    "ultimate_dna": {
+      "name": "Ultimate DNA",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_GALAXY_FISH",
+      "stats": {
+        "FARMING_FORTUNE": 1,
+        "MINING_FORTUNE": 1,
+        "FORAGING_FORTUNE": 1
+      },
+      "when": "always",
+      "description": "Grants +1  Mining Fortune,  Farming Fortune, and  Foraging Fortune."
+    },
+    "undead": {
+      "name": "Undead Ruler",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_ZOMBIE_SOLDIER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +3% more  Damage against  Undead mobs."
+    },
+    "undead_essence": {
+      "name": "Essence of Unliving",
+      "rarity": "RARE",
+      "shard": "SHARD_REVENANT",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Undead Essence."
+    },
+    "undead_resistance": {
+      "name": "Undead Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_TANK_ZOMBIE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Undead mobs."
+    },
+    "underwater_tracker": {
+      "name": "Underwater Tracker",
+      "rarity": "RARE",
+      "shard": "SHARD_NOZZLENOSE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking while on Fishing Islands."
+    },
+    "unity_is_strength": {
+      "name": "Unity is Strength",
+      "rarity": "COMMON",
+      "shard": "SHARD_TADGANG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.02  Sweep for each unique Common Attribute you own."
+    },
+    "unlimited_energy": {
+      "name": "Unlimited Energy",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_ETHERDRAKE",
+      "stats": {},
+      "when": "always",
+      "description": "Your  Crit Damage is increased by +0.1%."
+    },
+    "unlimited_power": {
+      "name": "Unlimited Power",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_JORMUNG",
+      "stats": {},
+      "when": "always",
+      "description": "Your  Strength is increased by +0.1%."
+    },
+    "veil": {
+      "name": "Veil",
+      "rarity": "EPIC",
+      "shard": "SHARD_GHOST",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  True Defense."
+    },
+    "veteran": {
+      "name": "Veteran",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_APEX_DRAGON",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1 ☯ Combat Wisdom."
+    },
+    "visitor_bait": {
+      "name": "Visitor Speed",
+      "rarity": "COMMON",
+      "shard": "SHARD_MUDWORM",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors arrive +1% faster."
+    },
+    "visitor_cheese": {
+      "name": "Visitor Cheese",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_WOODLOUSE",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors have a +0.25% chance to bring Tasty Cheese."
+    },
+    "visitor_compost": {
+      "name": "Visitor Compost",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_PARCHED",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors have a +0.25% chance to bring Compost."
+    },
+    "visitor_dung": {
+      "name": "Visitor Dung",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_DUNG_BEETLE",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors have a +0.25% chance to bring Dung."
+    },
+    "visitor_honey": {
+      "name": "Visitor Honey",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_HONEYBUG",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors have a +0.25% chance to bring Honey Jar."
+    },
+    "visitor_plant": {
+      "name": "Visitor Plant",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_RED_PANDA",
+      "stats": {},
+      "when": "always",
+      "description": "Garden Visitors have a +0.25% chance to bring Plant Matter."
+    },
+    "warrior": {
+      "name": "Warrior",
+      "rarity": "EPIC",
+      "shard": "SHARD_BARBARIAN_DUKE_X",
+      "stats": {},
+      "when": "always",
+      "description": "Increases melee damage dealt by +2.5%."
+    },
+    "wart_eater": {
+      "name": "Wart Eater",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_WARTYBUG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +0.01% chance to obtain a Warty when breaking Nether Warts."
+    },
+    "water_elemental": {
+      "name": "Water Elemental",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_TIDE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Intelligence."
+    },
+    "why_not_more": {
+      "name": "Why Not More",
+      "rarity": "EPIC",
+      "shard": "SHARD_TOUCAN",
+      "stats": {},
+      "when": "always",
+      "description": "Your pet's EXP Share grants +1% more EXP."
+    },
+    "wind_elemental": {
+      "name": "Wind Elemental",
+      "rarity": "EPIC",
+      "shard": "SHARD_AERO",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Strength."
+    },
+    "wings_of_destiny": {
+      "name": "Wings of Destiny",
+      "rarity": "LEGENDARY",
+      "shard": "SHARD_ANANKE",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the odds of finding Ananke Feathers by +2%."
+    },
+    "winter_serendipity": {
+      "name": "Winter's Serendipity",
+      "rarity": "RARE",
+      "shard": "SHARD_SNOWFIN",
+      "stats": {},
+      "when": "always",
+      "description": "Increases the odds of finding rare items in Winter Gifts by +2%."
+    },
+    "witchs_fortune": {
+      "name": "Witch's Fortune",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SEA_WITCH",
+      "stats": {},
+      "when": "always",
+      "description": "Increases your chance of dropping Ingredients during the Year of the Witch by +1%."
+    },
+    "wither_essence": {
+      "name": "Essence of Wither",
+      "rarity": "RARE",
+      "shard": "SHARD_WITHER",
+      "stats": {},
+      "when": "always",
+      "description": "Gain +1% more Wither Essence."
+    },
+    "wood_elemental": {
+      "name": "Wood Elemental",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_BRAMBLE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +2  Health."
+    },
+    "woodland_fortune": {
+      "name": "Woodland Fortune",
+      "rarity": "RARE",
+      "shard": "SHARD_HIDEONFLOOR",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Magic Find on  Woodland mobs."
+    },
+    "woodland_resistance": {
+      "name": "Woodland Resistance",
+      "rarity": "COMMON",
+      "shard": "SHARD_STAG_BEETLE",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +4  Defense against  Woodland mobs."
+    },
+    "yeti_tracker": {
+      "name": "Yeti Tracker",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_SHUDDERSQUID",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking towards Yeti."
+    },
+    "yog_membrane": {
+      "name": "Yog Membrane",
+      "rarity": "COMMON",
+      "shard": "SHARD_YOG",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +1  Heat Resistance."
+    },
+    "yummy": {
+      "name": "Yummy",
+      "rarity": "COMMON",
+      "shard": "SHARD_BIRRIES",
+      "stats": {},
+      "when": "always",
+      "description": "Grants a +10% chance to drop double Berries and Sea Lumies."
+    },
+    "zealot_tracker": {
+      "name": "Zealot Tracker",
+      "rarity": "UNCOMMON",
+      "shard": "SHARD_GAZER",
+      "stats": {},
+      "when": "always",
+      "description": "Grants +0.5  Tracking towards Special Zealots."
+    }
+  }
 }

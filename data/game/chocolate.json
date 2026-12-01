@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "menu": "^Chocolate Factory$",
+  "chocolate": "^(?<n>[\\d,]+) Chocolate$",
+  "perSecond": "^(?<n>[\\d,.]+) per second$",
+  "allTime": "^All-time Chocolate: (?<n>[\\d,]+)$",
+  "maxChocolate": "^Max Chocolate: (?<n>[\\d.,]+[KMB]?)$",
+  "prestige": "^Chocolate Factory (?<level>[IVX]+)$",
+  "towerName": "^Time Tower (?<level>[IVX]+)$",
+  "towerCharges": "^Charges: (?<have>\\d+)/(?<max>\\d+)$",
+  "towerStatus": "^Status: (?<status>.+)$",
+  "barn": "^Your Barn: (?<have>\\d+)/(?<max>\\d+) Rabbits$",
+  "eventSeasons": ["Early Spring", "Spring", "Late Spring"]
+}

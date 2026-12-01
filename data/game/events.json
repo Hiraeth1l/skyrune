@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "menu": "^Calendar and Events$",
+  "startsIn": "^Starts in: (?<time>.+)$",
+  "lasts": "^Event lasts for (?<time>.+)!$",
+  "ordinal": "^\\d+(?:st|nd|rd|th) ",
+  "soonMinutes": 60
+}

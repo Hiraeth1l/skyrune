@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "riddle": "^\\[NPC\\] Fetchur: (?:its|theyre) (?<riddle>[a-zA-Z, \\-]+)$",
+  "answers": {
+    "yellow and see through": "Yellow Stained Glass",
+    "circular and sometimes moves": "Compass",
+    "expensive minerals": "Mithril",
+    "useful during celebrations": "Firework Rocket",
+    "hot and gives energy": "Cheap, Decent or Black Coffee",
+    "tall and can be opened": "Any Wooden Door or an Iron Door",
+    "brown and fluffy": "Rabbit's Foot",
+    "explosive but more than usual": "Superboom TNT",
+    "wearable and grows": "Pumpkin",
+    "shiny and makes sparks": "Flint and Steel",
+    "green and some dudes trade stuff for it": "Emerald",
+    "red and soft": "Red Wool"
+  }
+}

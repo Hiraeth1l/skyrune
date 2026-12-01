@@ -1,0 +1,1662 @@
+{
+ "schema": 1,
+ "source": "Room names, types, shapes, secret and crypt counts and room cores from Odin (github.com/odtheking/OdinFabric, assets/odin/rooms.json), BSD 3-Clause, Copyright (c) 2025 odtheking.",
+ "coreTop": 140,
+ "coreBottom": 12,
+ "rooms": [
+  {
+   "name": "Admin",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    518379920
+   ],
+   "crypts": 34,
+   "trappedChests": 0
+  },
+  {
+   "name": "Altar",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    1591923028,
+    1958840063,
+    -1927723170
+   ],
+   "secrets": 6,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Andesite",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1701988142
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Archway",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    259768244,
+    1440685825
+   ],
+   "secrets": 3,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Arrow Trap",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    313879976
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Atlas",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -190201621,
+    1910997131,
+    740650704,
+    -2080722918
+   ],
+   "secrets": 6,
+   "crypts": 5,
+   "trappedChests": 0
+  },
+  {
+   "name": "Balcony",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    1765345183,
+    2133731337
+   ],
+   "secrets": 4,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Banners",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1092023380
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Basement",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1491050733
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Beams",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1764045332
+   ],
+   "secrets": 2,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Big Red Flag",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -807913351
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Black Flag",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1779299819
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Blood",
+   "type": "BLOOD",
+   "shape": "1x1",
+   "cores": [
+    1898104308,
+    698844034
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Blue Skulls",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1410316771
+   ],
+   "secrets": 1,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Boulder",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -1129249963,
+    1047612794,
+    1280589896,
+    -609854937
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Bridges",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    1024359556,
+    454887921
+   ],
+   "secrets": 6,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Buttons",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -493713078,
+    -1578136054,
+    1033549564,
+    112871973
+   ],
+   "secrets": 5,
+   "crypts": 21,
+   "trappedChests": 1
+  },
+  {
+   "name": "Cage",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -407233803
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Cages",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1164795630
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Carpets",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    238642395,
+    -76292695
+   ],
+   "secrets": 1,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Cathedral",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -1530782553,
+    -1999467696,
+    950592972,
+    -508170344
+   ],
+   "secrets": 8,
+   "crypts": 5,
+   "trappedChests": 0
+  },
+  {
+   "name": "Catwalk",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    -1556782371,
+    -2024953154,
+    1179970013
+   ],
+   "secrets": 6,
+   "crypts": 5,
+   "trappedChests": 0
+  },
+  {
+   "name": "Cell",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1560740373
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Chains",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -448181487
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Chambers",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    -27291325,
+    -2119802509,
+    -546080393
+   ],
+   "secrets": 5,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Cobble Wall Pillar",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -170648742
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Creeper Beams",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    1264110624,
+    866773091,
+    -1655263707
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Criss-Cross",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1879625096
+   ],
+   "secrets": 1,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Crypt",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    1113194131,
+    1376295224
+   ],
+   "secrets": 5,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Deathmite",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    706341009,
+    2089865315,
+    -414187054
+   ],
+   "secrets": 6,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Default",
+   "type": "CHAMPION",
+   "shape": "1x1",
+   "cores": [
+    -1637527174,
+    -1199831932
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Diagonal",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    516895741,
+    476976104,
+    -959823640
+   ],
+   "secrets": 4,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Dino Site",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    -678116754,
+    -970680134,
+    1735273877
+   ],
+   "secrets": 4,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Dip",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1373895553
+   ],
+   "secrets": 2,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Dome",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1468156116,
+    291108944
+   ],
+   "secrets": 2,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Doors",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    -811830702,
+    551939185
+   ],
+   "secrets": 5,
+   "crypts": 7,
+   "trappedChests": 0
+  },
+  {
+   "name": "Double Diamond",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1857926981
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Dragon",
+   "type": "CHAMPION",
+   "shape": "1x1",
+   "cores": [
+    -1334473473
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Drop",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1779237820
+   ],
+   "secrets": 2,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Dueces",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -697416341
+   ],
+   "secrets": 3,
+   "crypts": 6,
+   "trappedChests": 1
+  },
+  {
+   "name": "Duncan",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1999038851
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "End",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -531914593
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Entrance",
+   "type": "ENTRANCE",
+   "shape": "1x1",
+   "cores": [
+    -16485885,
+    -47045487,
+    77375583
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Fairy",
+   "type": "FAIRY",
+   "shape": "1x1",
+   "cores": [
+    -645035252
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Flags",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -55302423,
+    -611463932,
+    -2069105515,
+    908422074
+   ],
+   "secrets": 7,
+   "crypts": 8,
+   "trappedChests": 0
+  },
+  {
+   "name": "Gold",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    992885012,
+    35550104
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Golden Oasis",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    178277726
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Grand Library",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    -1142842273,
+    648931278
+   ],
+   "secrets": 4,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Granite",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -41110951
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Grass Ruin",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    -1049958927,
+    438605094,
+    2015882449,
+    -1847986179
+   ],
+   "secrets": 3,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Gravel",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    -1149900195,
+    -558347945,
+    1422441247,
+    244770880
+   ],
+   "secrets": 6,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Hall",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -442394410
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Hallway",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    -1326659171,
+    1051405699,
+    -1454277723,
+    1020848351
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Higher Blaze",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -1752027278,
+    -1477567187
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Ice Fill",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -1871216735,
+    72131612,
+    -1404774853
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Ice Path",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -145184586
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Jumping Skulls",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    205151025
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "King Midas",
+   "type": "CHAMPION",
+   "shape": "1x1",
+   "cores": [
+    -1916395486
+   ],
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Knight",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1519890056
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Lava Pit",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -695235565
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Lava Ravine",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    1131013667,
+    2036450719,
+    -854539536
+   ],
+   "secrets": 6,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Layers",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    965792061,
+    -923498250,
+    161195688,
+    -91111782
+   ],
+   "secrets": 8,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Leaves",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    643669164
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Locked Away",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    706748439
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Logs",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1783642819
+   ],
+   "secrets": 4,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Long Hall",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    587195362
+   ],
+   "secrets": 3,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Lots Of Floors",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1112550874
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Lower Blaze",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -441650545,
+    911747293
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mage",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    1475692888,
+    925853313
+   ],
+   "secrets": 4,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Market",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    945592478,
+    -1882970229,
+    300771790
+   ],
+   "secrets": 5,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Melon",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    -1164821574,
+    578838281,
+    -1740446783
+   ],
+   "secrets": 7,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mines",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -42175953,
+    1905421134,
+    -1565557409,
+    -892257050
+   ],
+   "secrets": 10,
+   "crypts": 11,
+   "trappedChests": 0
+  },
+  {
+   "name": "Trinity",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    302128578
+   ],
+   "secrets": 4,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mirror",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    76347246
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mossy",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    -751626537,
+    705890228,
+    1402530236,
+    -408036566
+   ],
+   "secrets": 4,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Multicolored",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -543960045
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mural",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -743021993
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Museum",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -1505871564,
+    1250712883,
+    898168212,
+    -95130049
+   ],
+   "secrets": 5,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Mushroom",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1461632797
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "New Trap",
+   "type": "TRAP",
+   "shape": "1x1",
+   "cores": [
+    -1471076910,
+    1043953833,
+    -686376510,
+    1851993785
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 1
+  },
+  {
+   "name": "Old Trap",
+   "type": "TRAP",
+   "shape": "1x1",
+   "cores": [
+    1590699551,
+    -85564220
+   ],
+   "secrets": 4,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Overgrown",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -726297434
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Overgrown Chains",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    95969553
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Painting",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -725718835
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Pedestal",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    -1792508076,
+    1549240174
+   ],
+   "secrets": 5,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Perch",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -444976906
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Pipes",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    464805832,
+    1942538809,
+    -1208278490,
+    1917735700
+   ],
+   "secrets": 7,
+   "crypts": 9,
+   "trappedChests": 0
+  },
+  {
+   "name": "Pirate",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    884966227,
+    252263088,
+    2061161472
+   ],
+   "secrets": 6,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Pit",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    -1477466539,
+    -19869269,
+    419868305,
+    968300381,
+    634229450
+   ],
+   "secrets": 5,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Pressure Plates",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    763731417,
+    -2105744124,
+    2023286596
+   ],
+   "secrets": 6,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Prison Cell",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    845343581
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Purple Flags",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    1500789482,
+    664490773
+   ],
+   "secrets": 5,
+   "crypts": 7,
+   "trappedChests": 0
+  },
+  {
+   "name": "Quad Lava",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1865354448
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Quartz Knight",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    667192030,
+    -22728251,
+    -1420471034,
+    -215394360
+   ],
+   "secrets": 7,
+   "crypts": 9,
+   "trappedChests": 0
+  },
+  {
+   "name": "Quiz",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -1517679865,
+    127714189
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Raccoon",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1723880923
+   ],
+   "secrets": 4,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Rail Track",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -1362847550
+   ],
+   "secrets": 3,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Rails",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -746461328,
+    497837740,
+    -1272603595,
+    -1882412922
+   ],
+   "secrets": 9,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Rare Carpets",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    1613728006
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Rare Overgrown",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -1907291752
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Rare Pillars",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -609209015
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Red Blue",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    794366741,
+    -443330283,
+    -362002608,
+    -608091458
+   ],
+   "secrets": 4,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Red Green",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1800029469
+   ],
+   "secrets": 3,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Redstone Crypt",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    47559182,
+    1446016334,
+    -889320918,
+    -1978791555
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Redstone Key",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    684588480,
+    -1986945620
+   ],
+   "secrets": 3,
+   "crypts": 4,
+   "trappedChests": 1
+  },
+  {
+   "name": "Redstone Warrior",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    217300640,
+    -380862700
+   ],
+   "secrets": 3,
+   "crypts": 4,
+   "trappedChests": 0
+  },
+  {
+   "name": "Ritual",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -610787478
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Sand Dragon",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    1781758146
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Sarcophagus",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1167774036,
+    -771559429
+   ],
+   "secrets": 3,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Scaffolding",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -2146618657,
+    -2091078305
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Shadow Assassin",
+   "type": "CHAMPION",
+   "shape": "1x1",
+   "cores": [
+    397211721
+   ],
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Silver Sword",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1899702429
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Skull",
+   "type": "NORMAL",
+   "shape": "1x2",
+   "cores": [
+    -1554372511,
+    80464378
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Slabs",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    568922940
+   ],
+   "secrets": 2,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Slime",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    419670099,
+    136252599,
+    878407749
+   ],
+   "secrets": 5,
+   "crypts": 1,
+   "trappedChests": 1
+  },
+  {
+   "name": "Sloth",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -566399217
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Small Stairs",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -998001944
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Small Waterfall",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1188349447
+   ],
+   "secrets": 2,
+   "crypts": 5,
+   "trappedChests": 0
+  },
+  {
+   "name": "Spider",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    -716030238,
+    -1647063650,
+    -40178107
+   ],
+   "secrets": 9,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Spikes",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1484939648
+   ],
+   "secrets": 3,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Staircase",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -151940807
+   ],
+   "secrets": 3,
+   "crypts": 2,
+   "trappedChests": 0
+  },
+  {
+   "name": "Stairs",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    157642096,
+    1758646790,
+    -265444784,
+    -2033694003
+   ],
+   "secrets": 4,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Steps",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    755816704,
+    -340486787
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Stone Window",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -1740718028
+   ],
+   "secrets": 2,
+   "crypts": 1,
+   "trappedChests": 0
+  },
+  {
+   "name": "Supertall",
+   "type": "NORMAL",
+   "shape": "2x2",
+   "cores": [
+    -296996262,
+    1395242314,
+    -1760780706,
+    -1867603567
+   ],
+   "secrets": 6,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Teleport Maze",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    799715466
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Temple",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    1575914755
+   ],
+   "secrets": 3,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Three Floors",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    -1444508608
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Three Weirdos",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -2056613688
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Tic Tac Toe",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    -738945309,
+    29612250
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Tombstone",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    535698739
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Tomioka",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1191537425
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Vinny 8 Ball",
+   "type": "RARE",
+   "shape": "1x1",
+   "cores": [
+    872815555
+   ],
+   "secrets": 1,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Water",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -333637832
+   ],
+   "secrets": 2,
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Water Board",
+   "type": "PUZZLE",
+   "shape": "1x1",
+   "cores": [
+    379499781,
+    -1229365170,
+    -589525429
+   ],
+   "crypts": 0,
+   "trappedChests": 0
+  },
+  {
+   "name": "Waterfall",
+   "type": "NORMAL",
+   "shape": "1x4",
+   "cores": [
+    90256084,
+    228212335,
+    -1682661340,
+    520419865
+   ],
+   "secrets": 8,
+   "crypts": 3,
+   "trappedChests": 0
+  },
+  {
+   "name": "Well",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    629394370,
+    1261773246,
+    1276013917
+   ],
+   "secrets": 7,
+   "crypts": 5,
+   "trappedChests": 0
+  },
+  {
+   "name": "Withermancer",
+   "type": "NORMAL",
+   "shape": "L",
+   "cores": [
+    902780459,
+    1963543962,
+    1140917779
+   ],
+   "secrets": 4,
+   "crypts": 6,
+   "trappedChests": 0
+  },
+  {
+   "name": "Wizard",
+   "type": "NORMAL",
+   "shape": "1x3",
+   "cores": [
+    -1164862049,
+    222124420,
+    926568393
+   ],
+   "secrets": 4,
+   "crypts": 8,
+   "trappedChests": 0
+  },
+  {
+   "name": "Zodd",
+   "type": "NORMAL",
+   "shape": "1x1",
+   "cores": [
+    -1403940419
+   ],
+   "secrets": 1,
+   "crypts": 1,
+   "trappedChests": 0
+  }
+ ]
+}

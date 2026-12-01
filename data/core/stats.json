@@ -4,6 +4,7 @@
     { "id": "FARMING_FORTUNE", "names": ["FARMING_FORTUNE"] },
     { "id": "FARMING_WISDOM", "names": ["FARMING_WISDOM"] },
     { "id": "MINING_FORTUNE", "names": ["MINING_FORTUNE"] },
+    { "id": "FORAGING_FORTUNE", "names": ["FORAGING_FORTUNE"] },
     { "id": "SPEED", "names": ["SPEED", "WALK_SPEED"] },
     { "id": "HEALTH", "names": ["HEALTH"] },
     { "id": "DEFENSE", "names": ["DEFENSE"] }

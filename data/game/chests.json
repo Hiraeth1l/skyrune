@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "menu": "^(?:Wood|Gold|Diamond|Emerald|Obsidian|Bedrock) Chest$",
+  "openButton": "^Open Reward Chest$",
+  "coins": "^(?<amount>[\\d,]+) Coins$",
+  "key": "^Dungeon Chest Key$",
+  "keyId": "DUNGEON_CHEST_KEY"
+}

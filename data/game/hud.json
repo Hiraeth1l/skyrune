@@ -5,7 +5,10 @@
     "server": "^(?<date>\\d{2}/\\d{2}/\\d{2}) (?<server>\\S+)(?: .*)?$",
     "location": "^[\\u23E3\\u0444\\uE000-\\uF8FF]\\s*(?<area>.+)$",
     "season": "^(?:Early |Late )?(?:Spring|Summer|Autumn|Winter) \\d{1,2}(?:st|nd|rd|th)$",
-    "time": "^\\d{1,2}:\\d{2}(?:am|pm)\\b.*$"
+    "time": "^\\d{1,2}:\\d{2}(?:am|pm)\\b.*$",
+    "night": "^\\d{1,2}:\\d{2}(?:am|pm)\\b.*\\u263D.*$",
+    "day": "^\\d{1,2}:\\d{2}(?:am|pm)\\b.*\\u2600.*$",
+    "plot": "^Plot - (?<plot>\\d+)$"
   },
   "tab": {
     "columns": ["^Info$", "^Account Info$", "^Dungeon Stats$", "^Server Info$"],

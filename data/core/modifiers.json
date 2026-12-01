@@ -1,27 +1,16 @@
 {
-  "reforge": {
-    "mossy":      { "FARMING_FORTUNE": 30.0 },
-    "earthy":     { "FARMING_FORTUNE": 30.0 },
-    "overpriced": { "FARMING_FORTUNE": 25.0 },
-    "rooted":     { "FARMING_FORTUNE": 21.0 },
-    "blessed":    { "FARMING_FORTUNE": 20.0 },
-    "deep_fried": { "FARMING_FORTUNE": 20.0 },
-    "mantid":     { "FARMING_FORTUNE": 12.0 },
-    "squeaky":    { "FARMING_FORTUNE": 12.0 },
-    "bountiful":  { "FARMING_FORTUNE": 10.0 },
-    "bustling":   { "FARMING_FORTUNE": 10.0 },
-    "robust":     { "FARMING_FORTUNE": 10.0 },
-    "green_thumb":{ "FARMING_FORTUNE": 6.0 },
-    "blooming":   { "FARMING_FORTUNE": 6.0 }
-  },
-  "gemStat": { "PERIDOT": "FARMING_FORTUNE", "JADE": "MINING_FORTUNE" },
-  "gemstone": {
-    "PERFECT_PERIDOT_GEM": { "FARMING_FORTUNE": 6.0 },
-    "FLAWLESS_PERIDOT_GEM": { "FARMING_FORTUNE": 4.0 }
-  },
   "enchant": {
-    "harvesting": { "FARMING_FORTUNE": 12.5 },
-    "cultivating": { "FARMING_FORTUNE": 2.0 }
+    "harvesting": {
+      "FARMING_FORTUNE": 12.5
+    },
+    "cultivating": {
+      "FARMING_FORTUNE": 2.0
+    },
+    "pesterminator": {
+      "FARMING_FORTUNE": 2.0
+    }
   },
-  "perStar": { "FARMING_FORTUNE": 1.0 }
+  "perStar": {
+    "FARMING_FORTUNE": 1.0
+  }
 }
